@@ -1,0 +1,3481 @@
+{
+ "categories": [
+  {
+   "id": 1,
+   "name": "Elektronik",
+   "slug": "electronics"
+  },
+  {
+   "id": 2,
+   "name": "Moda",
+   "slug": "fashion"
+  },
+  {
+   "id": 3,
+   "name": "Ev ve Yaşam",
+   "slug": "home-living"
+  },
+  {
+   "id": 4,
+   "name": "Kitap",
+   "slug": "books"
+  },
+  {
+   "id": 5,
+   "name": "Dijital Kodlar",
+   "slug": "digital-codes"
+  }
+ ],
+ "stores": [
+  {
+   "id": 1,
+   "name": "TechStore",
+   "logoUrl": "https://placehold.co/200x200?text=TechStore",
+   "rating": 4.7,
+   "official": true
+  },
+  {
+   "id": 2,
+   "name": "ModaPlus",
+   "logoUrl": "https://placehold.co/200x200?text=ModaPlus",
+   "rating": 4.4,
+   "official": false
+  },
+  {
+   "id": 3,
+   "name": "HomeLife",
+   "logoUrl": "https://placehold.co/200x200?text=HomeLife",
+   "rating": 4.6,
+   "official": false
+  },
+  {
+   "id": 4,
+   "name": "BookNest",
+   "logoUrl": "https://placehold.co/200x200?text=BookNest",
+   "rating": 4.8,
+   "official": true
+  }
+ ],
+ "products": [
+  {
+   "id": 1,
+   "name": "Kablosuz Bluetooth Kulaklık",
+   "slug": "wireless-bluetooth-headphones",
+   "description": "Uzun pil ömrüne sahip rahat kablosuz kulaklık.",
+   "priceCents": 145990,
+   "stock": 45,
+   "soldCount": 180,
+   "viewCount": 950,
+   "badge": "BESTSELLER",
+   "categoryId": 1,
+   "storeId": 1,
+   "createdRank": 0,
+   "images": [
+    {
+     "id": 1,
+     "imageUrl": "https://images.unsplash.com/photo-1583394838336-acd977736f90?auto=format&fit=crop&w=1200&q=80",
+     "displayOrder": 1
+    },
+    {
+     "id": 2,
+     "imageUrl": "https://images.unsplash.com/photo-1546435770-a3e426bf472b?auto=format&fit=crop&w=1200&q=80",
+     "displayOrder": 2
+    }
+   ],
+   "variants": []
+  },
+  {
+   "id": 2,
+   "name": "Akıllı Saat Series 5",
+   "slug": "smart-watch-series-5",
+   "description": "Sağlık takibi ve bildirim desteği sunan sade akıllı saat.",
+   "priceCents": 264900,
+   "stock": 32,
+   "soldCount": 96,
+   "viewCount": 740,
+   "badge": "FEATURED",
+   "categoryId": 1,
+   "storeId": 1,
+   "createdRank": 0,
+   "images": [
+    {
+     "id": 3,
+     "imageUrl": "https://images.unsplash.com/photo-1579586337278-3befd40fd17a?auto=format&fit=crop&w=1200&q=80",
+     "displayOrder": 1
+    },
+    {
+     "id": 4,
+     "imageUrl": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=1200&q=80",
+     "displayOrder": 2
+    }
+   ],
+   "variants": []
+  },
+  {
+   "id": 3,
+   "name": "Taşınabilir Powerbank 20000 mAh",
+   "slug": "portable-power-bank-20000-mah",
+   "description": "Telefon ve tabletler için yüksek kapasiteli powerbank.",
+   "priceCents": 96990,
+   "stock": 80,
+   "soldCount": 230,
+   "viewCount": 1100,
+   "badge": "DISCOUNTED",
+   "categoryId": 1,
+   "storeId": 1,
+   "createdRank": 0,
+   "images": [
+    {
+     "id": 5,
+     "imageUrl": "https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?auto=format&fit=crop&w=1200&q=80",
+     "displayOrder": 1
+    },
+    {
+     "id": 6,
+     "imageUrl": "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?auto=format&fit=crop&w=1200&q=80",
+     "displayOrder": 2
+    }
+   ],
+   "variants": []
+  },
+  {
+   "id": 4,
+   "name": "Basic Pamuklu Tişört",
+   "slug": "basic-cotton-t-shirt",
+   "description": "Günlük kullanım için yumuşak pamuklu tişört.",
+   "priceCents": 29990,
+   "stock": 120,
+   "soldCount": 340,
+   "viewCount": 880,
+   "badge": "BESTSELLER",
+   "categoryId": 2,
+   "storeId": 2,
+   "createdRank": 0,
+   "images": [
+    {
+     "id": 7,
+     "imageUrl": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=1200&q=80",
+     "displayOrder": 1
+    },
+    {
+     "id": 8,
+     "imageUrl": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=1200&q=80",
+     "displayOrder": 2
+    }
+   ],
+   "variants": [
+    {
+     "id": 11,
+     "variantType": "BEDEN",
+     "variantValue": "L",
+     "stock": 24
+    },
+    {
+     "id": 6,
+     "variantType": "BEDEN",
+     "variantValue": "M",
+     "stock": 28
+    },
+    {
+     "id": 4,
+     "variantType": "BEDEN",
+     "variantValue": "S",
+     "stock": 20
+    },
+    {
+     "id": 9,
+     "variantType": "BEDEN",
+     "variantValue": "XL",
+     "stock": 18
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "name": "Slim Fit Kot Pantolon",
+   "slug": "slim-fit-denim-jeans",
+   "description": "Klasik stile sahip rahat slim fit kot pantolon.",
+   "priceCents": 109900,
+   "stock": 55,
+   "soldCount": 140,
+   "viewCount": 620,
+   "badge": null,
+   "categoryId": 2,
+   "storeId": 2,
+   "createdRank": 0,
+   "images": [
+    {
+     "id": 9,
+     "imageUrl": "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=1200&q=80",
+     "displayOrder": 1
+    },
+    {
+     "id": 10,
+     "imageUrl": "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=1200&q=80",
+     "displayOrder": 2
+    }
+   ],
+   "variants": []
+  },
+  {
+   "id": 6,
+   "name": "Günlük Sneaker Ayakkabı",
+   "slug": "casual-sneaker-shoes",
+   "description": "Günlük kombinler için hafif sneaker ayakkabı.",
+   "priceCents": 179990,
+   "stock": 38,
+   "soldCount": 115,
+   "viewCount": 700,
+   "badge": "NEW",
+   "categoryId": 2,
+   "storeId": 2,
+   "createdRank": 0,
+   "images": [
+    {
+     "id": 11,
+     "imageUrl": "https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=1200&q=80",
+     "displayOrder": 1
+    },
+    {
+     "id": 12,
+     "imageUrl": "https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=1200&q=80",
+     "displayOrder": 2
+    }
+   ],
+   "variants": []
+  },
+  {
+   "id": 7,
+   "name": "Seramik Yemek Takımı",
+   "slug": "ceramic-dinner-set",
+   "description": "Aile sofraları için modern seramik yemek takımı.",
+   "priceCents": 149990,
+   "stock": 24,
+   "soldCount": 75,
+   "viewCount": 430,
+   "badge": "FREE_SHIPPING",
+   "categoryId": 3,
+   "storeId": 3,
+   "createdRank": 0,
+   "images": [
+    {
+     "id": 13,
+     "imageUrl": "https://images.unsplash.com/photo-1610701596061-2ecf227e85b2?auto=format&fit=crop&w=1200&q=80",
+     "displayOrder": 1
+    },
+    {
+     "id": 14,
+     "imageUrl": "https://images.unsplash.com/photo-1603199506016-b9a594b593c0?auto=format&fit=crop&w=1200&q=80",
+     "displayOrder": 2
+    }
+   ],
+   "variants": []
+  },
+  {
+   "id": 8,
+   "name": "Pamuklu Nevresim Takımı",
+   "slug": "soft-cotton-bed-sheet-set",
+   "description": "Çift kişilik yataklar için rahat nevresim takımı.",
+   "priceCents": 89990,
+   "stock": 60,
+   "soldCount": 190,
+   "viewCount": 520,
+   "badge": "DISCOUNTED",
+   "categoryId": 3,
+   "storeId": 3,
+   "createdRank": 0,
+   "images": [
+    {
+     "id": 15,
+     "imageUrl": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80",
+     "displayOrder": 1
+    },
+    {
+     "id": 16,
+     "imageUrl": "https://images.unsplash.com/photo-1505693314120-0d443867891c?auto=format&fit=crop&w=1200&q=80",
+     "displayOrder": 2
+    }
+   ],
+   "variants": []
+  },
+  {
+   "id": 9,
+   "name": "Ahşap Masa Düzenleyici",
+   "slug": "desk-organizer-wooden",
+   "description": "Daha düzenli bir çalışma alanı için ahşap masa düzenleyici.",
+   "priceCents": 44990,
+   "stock": 70,
+   "soldCount": 88,
+   "viewCount": 360,
+   "badge": null,
+   "categoryId": 3,
+   "storeId": 3,
+   "createdRank": 0,
+   "images": [
+    {
+     "id": 17,
+     "imageUrl": "https://images.unsplash.com/photo-1644463589256-02679b9c0767?auto=format&fit=crop&w=1200&q=80",
+     "displayOrder": 1
+    }
+   ],
+   "variants": []
+  },
+  {
+   "id": 10,
+   "name": "Clean Code Temelleri",
+   "slug": "clean-code-basics",
+   "description": "Yazılım geliştirmeye yeni başlayanlar için sade bir kitap.",
+   "priceCents": 49990,
+   "stock": 40,
+   "soldCount": 210,
+   "viewCount": 980,
+   "badge": "FEATURED",
+   "categoryId": 4,
+   "storeId": 4,
+   "createdRank": 0,
+   "images": [
+    {
+     "id": 19,
+     "imageUrl": "https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=1200&q=80",
+     "displayOrder": 1
+    },
+    {
+     "id": 20,
+     "imageUrl": "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=1200&q=80",
+     "displayOrder": 2
+    }
+   ],
+   "variants": []
+  },
+  {
+   "id": 11,
+   "name": "Modern Java Rehberi",
+   "slug": "modern-java-guide",
+   "description": "Backend geliştiriciler için pratik Java rehberi.",
+   "priceCents": 56990,
+   "stock": 35,
+   "soldCount": 160,
+   "viewCount": 820,
+   "badge": "NEW",
+   "categoryId": 4,
+   "storeId": 4,
+   "createdRank": 0,
+   "images": [
+    {
+     "id": 21,
+     "imageUrl": "https://images.unsplash.com/photo-1610116306796-6fea9f4fae38?auto=format&fit=crop&w=1200&q=80",
+     "displayOrder": 1
+    },
+    {
+     "id": 22,
+     "imageUrl": "https://images.unsplash.com/photo-1456324504439-367cee3b3c32?auto=format&fit=crop&w=1200&q=80",
+     "displayOrder": 2
+    }
+   ],
+   "variants": []
+  },
+  {
+   "id": 12,
+   "name": "Spring Boot Başlangıç Kitabı",
+   "slug": "spring-boot-starter-handbook",
+   "description": "Örneklerle anlatılan sade Spring Boot başlangıç kitabı.",
+   "priceCents": 62990,
+   "stock": 28,
+   "soldCount": 130,
+   "viewCount": 760,
+   "badge": "BESTSELLER",
+   "categoryId": 4,
+   "storeId": 4,
+   "createdRank": 0,
+   "images": [
+    {
+     "id": 23,
+     "imageUrl": "https://images.unsplash.com/photo-1543002588-bfa74002ed7e?auto=format&fit=crop&w=1200&q=80",
+     "displayOrder": 1
+    },
+    {
+     "id": 24,
+     "imageUrl": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=1200&q=80",
+     "displayOrder": 2
+    }
+   ],
+   "variants": []
+  },
+  {
+   "id": 13,
+   "name": "Gürültü Engelleyici Bluetooth Kulaklık",
+   "slug": "noise-cancelling-bluetooth-headphones",
+   "description": "Günlük kullanım için dengeli ses ve konfor sunan kulaklık.",
+   "priceCents": 224990,
+   "stock": 48,
+   "soldCount": 120,
+   "viewCount": 640,
+   "badge": "FEATURED",
+   "categoryId": 1,
+   "storeId": 1,
+   "createdRank": 1,
+   "images": [
+    {
+     "id": 25,
+     "imageUrl": "https://images.unsplash.com/photo-1505740106531-4243f3831c78?auto=format&fit=crop&w=1200&q=80",
+     "displayOrder": 1
+    }
+   ],
+   "variants": []
+  },
+  {
+   "id": 14,
+   "name": "4K Action Kamera",
+   "slug": "4k-action-camera",
+   "description": "Seyahat ve spor çekimleri için kompakt 4K aksiyon kamera.",
+   "priceCents": 294900,
+   "stock": 30,
+   "soldCount": 85,
+   "viewCount": 510,
+   "badge": "NEW",
+   "categoryId": 1,
+   "storeId": 2,
+   "createdRank": 1,
+   "images": [
+    {
+     "id": 26,
+     "imageUrl": "https://images.unsplash.com/photo-1513193643083-07325d25a4b0?auto=format&fit=crop&w=1200&q=80",
+     "displayOrder": 1
+    }
+   ],
+   "variants": []
+  },
+  {
+   "id": 15,
+   "name": "Kablosuz Şarj Standı",
+   "slug": "wireless-charging-stand",
+   "description": "Masaüstü kullanım için hızlı kablosuz şarj standı.",
+   "priceCents": 79990,
+   "stock": 72,
+   "soldCount": 160,
+   "viewCount": 720,
+   "badge": "BESTSELLER",
+   "categoryId": 1,
+   "storeId": 3,
+   "createdRank": 1,
+   "images": [
+    {
+     "id": 27,
+     "imageUrl": "https://images.unsplash.com/photo-1603674554159-b62f6febbce5?auto=format&fit=crop&w=1200&q=80",
+     "displayOrder": 1
+    }
+   ],
+   "variants": []
+  },
+  {
+   "id": 16,
+   "name": "USB-C Hub 8 in 1",
+   "slug": "usb-c-hub-8-in-1",
+   "description": "Laptop bağlantılarını genişleten çoklu port USB-C hub.",
+   "priceCents": 116990,
+   "stock": 65,
+   "soldCount": 140,
+   "viewCount": 690,
+   "badge": null,
+   "categoryId": 1,
+   "storeId": 4,
+   "createdRank": 1,
+   "images": [
+    {
+     "id": 28,
+     "imageUrl": "https://cdn.dsmcdn.com/ty1321/product/media/images/prod/QC/20240516/10/4603277f-6313-3cc6-bb38-c689f76261ae/1_org_zoom.jpg",
+     "displayOrder": 1
+    }
+   ],
+   "variants": []
+  },
+  {
+   "id": 17,
+   "name": "Bluetooth Hoparlör Mini",
+   "slug": "bluetooth-speaker-mini",
+   "description": "Taşınabilir tasarımlı, net ses veren mini hoparlör.",
+   "priceCents": 99990,
+   "stock": 58,
+   "soldCount": 210,
+   "viewCount": 930,
+   "badge": "FREE_SHIPPING",
+   "categoryId": 1,
+   "storeId": 1,
+   "createdRank": 1,
+   "images": [
+    {
+     "id": 29,
+     "imageUrl": "https://images.unsplash.com/photo-1547052178-7f2c5a20c332?auto=format&fit=crop&w=1200&q=80",
+     "displayOrder": 1
+    }
+   ],
+   "variants": []
+  },
+  {
+   "id": 18,
+   "name": "Akıllı Ev Prizi",
+   "slug": "smart-home-plug",
+   "description": "Mobil uygulama ile uzaktan kontrol edilen akıllı priz.",
+   "priceCents": 54990,
+   "stock": 90,
+   "soldCount": 170,
+   "viewCount": 680,
+   "badge": null,
+   "categoryId": 1,
+   "storeId": 2,
+   "createdRank": 1,
+   "images": [
+    {
+     "id": 30,
+     "imageUrl": "https://image-ikea.mncdn.com/urunler/500_500/PE921270.jpg",
+     "displayOrder": 1
+    }
+   ],
+   "variants": []
+  },
+  {
+   "id": 19,
+   "name": "Mekanik Klavye TKL",
+   "slug": "mechanical-keyboard-tkl",
+   "description": "Kompakt düzenli, ofis ve oyun için mekanik klavye.",
+   "priceCents": 199900,
+   "stock": 40,
+   "soldCount": 95,
+   "viewCount": 560,
+   "badge": "FEATURED",
+   "categoryId": 1,
+   "storeId": 3,
+   "createdRank": 1,
+   "images": [
+    {
+     "id": 31,
+     "imageUrl": "https://images.unsplash.com/photo-1520092352425-9699926a9b0b?auto=format&fit=crop&w=1200&q=80",
+     "displayOrder": 1
+    }
+   ],
+   "variants": []
+  },
+  {
+   "id": 20,
+   "name": "Ergonomik Kablosuz Mouse",
+   "slug": "ergonomic-wireless-mouse",
+   "description": "Uzun kullanımda bile rahat tutuş sunan kablosuz mouse.",
+   "priceCents": 69990,
+   "stock": 82,
+   "soldCount": 180,
+   "viewCount": 760,
+   "badge": "BESTSELLER",
+   "categoryId": 1,
+   "storeId": 4,
+   "createdRank": 1,
+   "images": [
+    {
+     "id": 32,
+     "imageUrl": "https://images.unsplash.com/photo-1527814050087-3793815479db?auto=format&fit=crop&w=1200&q=80",
+     "displayOrder": 1
+    }
+   ],
+   "variants": []
+  },
+  {
+   "id": 21,
+   "name": "27 inç QHD Monitör",
+   "slug": "27-inch-qhd-monitor",
+   "description": "Canlı renkler ve net detaylar sunan 27 inç QHD monitör.",
+   "priceCents": 739900,
+   "stock": 22,
+   "soldCount": 60,
+   "viewCount": 450,
+   "badge": "NEW",
+   "categoryId": 1,
+   "storeId": 1,
+   "createdRank": 1,
+   "images": [
+    {
+     "id": 33,
+     "imageUrl": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1200&q=80",
+     "displayOrder": 1
+    }
+   ],
+   "variants": []
+  },
+  {
+   "id": 22,
+   "name": "Taşınabilir SSD 1TB",
+   "slug": "portable-ssd-1tb",
+   "description": "Yüksek hızlı veri aktarımı sağlayan dayanıklı taşınabilir SSD.",
+   "priceCents": 334990,
+   "stock": 36,
+   "soldCount": 88,
+   "viewCount": 500,
+   "badge": null,
+   "categoryId": 1,
+   "storeId": 2,
+   "createdRank": 1,
+   "images": [
+    {
+     "id": 34,
+     "imageUrl": "https://images.unsplash.com/photo-1577538926210-fc6cc624fde2?auto=format&fit=crop&w=1200&q=80",
+     "displayOrder": 1
+    }
+   ],
+   "variants": []
+  },
+  {
+   "id": 23,
+   "name": "Clean Architecture in Practice",
+   "slug": "clean-architecture-in-practice",
+   "description": "Katmanlı mimariyi örneklerle anlatan uygulamalı yazılım kitabı.",
+   "priceCents": 55990,
+   "stock": 44,
+   "soldCount": 130,
+   "viewCount": 700,
+   "badge": "FEATURED",
+   "categoryId": 4,
+   "storeId": 3,
+   "createdRank": 1,
+   "images": [
+    {
+     "id": 35,
+     "imageUrl": "https://m.media-amazon.com/images/I/71DmkwHR-VL._AC_UF894,1000_QL80_.jpg",
+     "displayOrder": 1
+    }
+   ],
+   "variants": []
+  },
+  {
+   "id": 24,
+   "name": "Refactoring Essentials",
+   "slug": "refactoring-essentials",
+   "description": "Kod kalitesini artırmaya yönelik temel refactoring teknikleri.",
+   "priceCents": 51990,
+   "stock": 40,
+   "soldCount": 118,
+   "viewCount": 640,
+   "badge": "BESTSELLER",
+   "categoryId": 4,
+   "storeId": 4,
+   "createdRank": 1,
+   "images": [
+    {
+     "id": 36,
+     "imageUrl": "https://images.unsplash.com/photo-1672309558498-cfcc89afff25?auto=format&fit=crop&w=1200&q=80",
+     "displayOrder": 1
+    }
+   ],
+   "variants": []
+  },
+  {
+   "id": 25,
+   "name": "Domain-Driven Design Notes",
+   "slug": "domain-driven-design-notes",
+   "description": "DDD kavramlarını pratik örneklerle özetleyen teknik kitap.",
+   "priceCents": 59990,
+   "stock": 35,
+   "soldCount": 90,
+   "viewCount": 520,
+   "badge": "NEW",
+   "categoryId": 4,
+   "storeId": 1,
+   "createdRank": 1,
+   "images": [
+    {
+     "id": 37,
+     "imageUrl": "https://miro.medium.com/v2/resize:fit:1400/1*peTjtB1Zx6pTnQOGtUU3gg.jpeg",
+     "displayOrder": 1
+    }
+   ],
+   "variants": []
+  },
+  {
+   "id": 26,
+   "name": "Microservices Patterns Handbook",
+   "slug": "microservices-patterns-handbook",
+   "description": "Mikroservislerde dayanıklılık ve iletişim desenlerini açıklar.",
+   "priceCents": 57990,
+   "stock": 38,
+   "soldCount": 96,
+   "viewCount": 560,
+   "badge": "FREE_SHIPPING",
+   "categoryId": 4,
+   "storeId": 2,
+   "createdRank": 1,
+   "images": [
+    {
+     "id": 38,
+     "imageUrl": "https://images.manning.com/book/b/dc43dfc-e43d-419d-b577-3809c6967442/Richardson-MP-HI.png",
+     "displayOrder": 1
+    }
+   ],
+   "variants": []
+  },
+  {
+   "id": 27,
+   "name": "Design Patterns Quick Guide",
+   "slug": "design-patterns-quick-guide",
+   "description": "Sık kullanılan tasarım desenlerini sade bir dille sunar.",
+   "priceCents": 45990,
+   "stock": 52,
+   "soldCount": 155,
+   "viewCount": 780,
+   "badge": null,
+   "categoryId": 4,
+   "storeId": 3,
+   "createdRank": 1,
+   "images": [
+    {
+     "id": 39,
+     "imageUrl": "https://cdn.waterstones.com/bookjackets/large/9780/3211/9780321125217.jpg",
+     "displayOrder": 1
+    }
+   ],
+   "variants": []
+  },
+  {
+   "id": 28,
+   "name": "Spring Security Fundamentals",
+   "slug": "spring-security-fundamentals",
+   "description": "Kimlik doğrulama ve yetkilendirme konularına giriş rehberi.",
+   "priceCents": 54990,
+   "stock": 41,
+   "soldCount": 122,
+   "viewCount": 670,
+   "badge": "FEATURED",
+   "categoryId": 4,
+   "storeId": 4,
+   "createdRank": 1,
+   "images": [
+    {
+     "id": 40,
+     "imageUrl": "https://m.media-amazon.com/images/I/61IPaca1ELL._AC_UF1000,1000_QL80_.jpg",
+     "displayOrder": 1
+    }
+   ],
+   "variants": []
+  },
+  {
+   "id": 29,
+   "name": "SQL Performance Playbook",
+   "slug": "sql-performance-playbook",
+   "description": "SQL sorgu performansını artırmak için pratik yaklaşım ve ipuçları.",
+   "priceCents": 48990,
+   "stock": 48,
+   "soldCount": 111,
+   "viewCount": 620,
+   "badge": null,
+   "categoryId": 4,
+   "storeId": 1,
+   "createdRank": 1,
+   "images": [
+    {
+     "id": 41,
+     "imageUrl": "https://m.media-amazon.com/images/I/81mZJiObMSL._AC_UF1000,1000_QL80_.jpg",
+     "displayOrder": 1
+    }
+   ],
+   "variants": []
+  },
+  {
+   "id": 30,
+   "name": "API Design Best Practices",
+   "slug": "api-design-best-practices",
+   "description": "Tutarlı ve sürdürülebilir API tasarımı için temel prensipler.",
+   "priceCents": 52990,
+   "stock": 47,
+   "soldCount": 108,
+   "viewCount": 600,
+   "badge": "BESTSELLER",
+   "categoryId": 4,
+   "storeId": 2,
+   "createdRank": 1,
+   "images": [
+    {
+     "id": 42,
+     "imageUrl": "https://images.manning.com/book/0/b4c8c91-f360-4fb3-bbec-13ab3dd26d68/Lauret-DWAPIs-HI.png",
+     "displayOrder": 1
+    }
+   ],
+   "variants": []
+  },
+  {
+   "id": 31,
+   "name": "Unit Testing for Teams",
+   "slug": "unit-testing-for-teams",
+   "description": "Takım ölçeğinde test yazma standartları ve örnekleri.",
+   "priceCents": 44990,
+   "stock": 53,
+   "soldCount": 140,
+   "viewCount": 740,
+   "badge": "NEW",
+   "categoryId": 4,
+   "storeId": 3,
+   "createdRank": 1,
+   "images": [
+    {
+     "id": 43,
+     "imageUrl": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTCrMzK0YYmqxxXUtjoZfxNIMVJrZmgqXrKWcR_hVNE3Fezvpj5XtaRRFDOdy1f2LTqBjOHnMhLYXbX8DokO9aAZXHJdTUcF6A7yXFmyLrYutE4atqU6QpuRw",
+     "displayOrder": 1
+    }
+   ],
+   "variants": []
+  },
+  {
+   "id": 32,
+   "name": "Pragmatic DevOps Guide",
+   "slug": "pragmatic-devops-guide",
+   "description": "CI/CD ve izleme süreçlerini sade bir çerçevede anlatır.",
+   "priceCents": 60990,
+   "stock": 33,
+   "soldCount": 86,
+   "viewCount": 510,
+   "badge": "FREE_SHIPPING",
+   "categoryId": 4,
+   "storeId": 4,
+   "createdRank": 1,
+   "images": [
+    {
+     "id": 44,
+     "imageUrl": "https://m.media-amazon.com/images/I/61gGR4uuT-L._AC_UF1000,1000_QL80_.jpg",
+     "displayOrder": 1
+    }
+   ],
+   "variants": []
+  },
+  {
+   "id": 33,
+   "name": "Bambu Kesme Tahtası Seti",
+   "slug": "bamboo-cutting-board-set",
+   "description": "Mutfakta düzenli kullanım için dayanıklı bambu kesme tahtası seti.",
+   "priceCents": 42990,
+   "stock": 78,
+   "soldCount": 170,
+   "viewCount": 760,
+   "badge": "BESTSELLER",
+   "categoryId": 3,
+   "storeId": 1,
+   "createdRank": 1,
+   "images": [
+    {
+     "id": 45,
+     "imageUrl": "https://static.ticimax.cloud/cdn-cgi/image/width=-,quality=99/48333/uploads/urunresimleri/buyuk/perotti-bambu-3-lu-kesme-tahtasi-seti-9d-41f.jpg",
+     "displayOrder": 1
+    }
+   ],
+   "variants": []
+  },
+  {
+   "id": 34,
+   "name": "Çift Katmanlı Saklama Kutusu",
+   "slug": "double-layer-storage-box",
+   "description": "Ev düzeni için çok amaçlı çift katmanlı saklama kutusu.",
+   "priceCents": 33990,
+   "stock": 92,
+   "soldCount": 190,
+   "viewCount": 800,
+   "badge": null,
+   "categoryId": 3,
+   "storeId": 2,
+   "createdRank": 1,
+   "images": [
+    {
+     "id": 46,
+     "imageUrl": "https://m.media-amazon.com/images/I/61lXAVv-kgL.jpg",
+     "displayOrder": 1
+    }
+   ],
+   "variants": []
+  },
+  {
+   "id": 35,
+   "name": "Minimal Masa Lambası",
+   "slug": "minimal-desk-lamp",
+   "description": "Çalışma masaları için sıcak ışık veren minimal tasarımlı lamba.",
+   "priceCents": 72990,
+   "stock": 54,
+   "soldCount": 132,
+   "viewCount": 640,
+   "badge": "FEATURED",
+   "categoryId": 3,
+   "storeId": 3,
+   "createdRank": 1,
+   "images": [
+    {
+     "id": 47,
+     "imageUrl": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=1200&q=80",
+     "displayOrder": 1
+    }
+   ],
+   "variants": []
+  },
+  {
+   "id": 36,
+   "name": "Ahşap Servis Tepsisi",
+   "slug": "wooden-serving-tray",
+   "description": "Kahvaltı ve sunumlar için kaymaz yüzeyli servis tepsisi.",
+   "priceCents": 38990,
+   "stock": 74,
+   "soldCount": 128,
+   "viewCount": 590,
+   "badge": null,
+   "categoryId": 3,
+   "storeId": 4,
+   "createdRank": 1,
+   "images": [
+    {
+     "id": 48,
+     "imageUrl": "https://static.ticimax.cloud/cdn-cgi/image/width=0,quality=0/4916/uploads/urunresimleri/buyuk/arcoform-servis-tepsisi-kaymaz-ceviz-a-3aad-d.jpeg",
+     "displayOrder": 1
+    }
+   ],
+   "variants": []
+  },
+  {
+   "id": 37,
+   "name": "Cam Baharatlık Takımı",
+   "slug": "glass-spice-jar-set",
+   "description": "Mutfak raflarında düzen sağlayan cam baharatlık seti.",
+   "priceCents": 31990,
+   "stock": 88,
+   "soldCount": 165,
+   "viewCount": 710,
+   "badge": "FREE_SHIPPING",
+   "categoryId": 3,
+   "storeId": 1,
+   "createdRank": 1,
+   "images": [
+    {
+     "id": 49,
+     "imageUrl": "https://images.unsplash.com/photo-1697294872375-9942fd94d2a7?auto=format&fit=crop&w=1200&q=80",
+     "displayOrder": 1
+    }
+   ],
+   "variants": []
+  },
+  {
+   "id": 38,
+   "name": "Dekoratif Kırlent Kılıfı Seti",
+   "slug": "decorative-cushion-cover-set",
+   "description": "Salon dekorasyonunu tamamlayan modern kırlent kılıf seti.",
+   "priceCents": 28990,
+   "stock": 98,
+   "soldCount": 176,
+   "viewCount": 730,
+   "badge": "NEW",
+   "categoryId": 3,
+   "storeId": 2,
+   "createdRank": 1,
+   "images": [
+    {
+     "id": 50,
+     "imageUrl": "https://images.unsplash.com/photo-1590251024078-8a6d9f90b02d?auto=format&fit=crop&w=1200&q=80",
+     "displayOrder": 1
+    }
+   ],
+   "variants": []
+  },
+  {
+   "id": 39,
+   "name": "Seramik Vazo İkili Set",
+   "slug": "ceramic-vase-duo-set",
+   "description": "Minimal çizgiler taşıyan dekoratif seramik vazo seti.",
+   "priceCents": 46990,
+   "stock": 62,
+   "soldCount": 104,
+   "viewCount": 550,
+   "badge": "FEATURED",
+   "categoryId": 3,
+   "storeId": 3,
+   "createdRank": 1,
+   "images": [
+    {
+     "id": 51,
+     "imageUrl": "https://images.unsplash.com/photo-1677761640321-b80251be00ca?auto=format&fit=crop&w=1200&q=80",
+     "displayOrder": 1
+    }
+   ],
+   "variants": []
+  },
+  {
+   "id": 40,
+   "name": "Banyo Havlu Seti",
+   "slug": "bath-towel-set",
+   "description": "Yumuşak dokulu, yüksek emiciliğe sahip havlu seti.",
+   "priceCents": 54990,
+   "stock": 69,
+   "soldCount": 121,
+   "viewCount": 610,
+   "badge": null,
+   "categoryId": 3,
+   "storeId": 4,
+   "createdRank": 1,
+   "images": [
+    {
+     "id": 52,
+     "imageUrl": "https://images.unsplash.com/photo-1766727923650-951353d8255f?auto=format&fit=crop&w=1200&q=80",
+     "displayOrder": 1
+    }
+   ],
+   "variants": []
+  },
+  {
+   "id": 41,
+   "name": "Çamaşır Sepeti Katlanabilir",
+   "slug": "foldable-laundry-basket",
+   "description": "Dar alanlara uygun katlanabilir çamaşır sepeti.",
+   "priceCents": 24990,
+   "stock": 105,
+   "soldCount": 205,
+   "viewCount": 860,
+   "badge": "BESTSELLER",
+   "categoryId": 3,
+   "storeId": 1,
+   "createdRank": 1,
+   "images": [
+    {
+     "id": 53,
+     "imageUrl": "https://images.unsplash.com/photo-1585314293845-4db3b9d0c6e9?auto=format&fit=crop&w=1200&q=80",
+     "displayOrder": 1
+    }
+   ],
+   "variants": []
+  },
+  {
+   "id": 42,
+   "name": "Mutfak Organizer Raf",
+   "slug": "kitchen-organizer-shelf",
+   "description": "Tezgah üstü kullanım için çok amaçlı mutfak organizer raf.",
+   "priceCents": 41990,
+   "stock": 83,
+   "soldCount": 149,
+   "viewCount": 690,
+   "badge": "NEW",
+   "categoryId": 3,
+   "storeId": 2,
+   "createdRank": 1,
+   "images": [
+    {
+     "id": 54,
+     "imageUrl": "https://images.unsplash.com/photo-1583315388850-347d1e737643?auto=format&fit=crop&w=1200&q=80",
+     "displayOrder": 1
+    }
+   ],
+   "variants": []
+  },
+  {
+   "id": 43,
+   "name": "Unisex Hoodie Basic",
+   "slug": "unisex-hoodie-basic",
+   "description": "Günlük kullanıma uygun rahat kesim basic hoodie.",
+   "priceCents": 96990,
+   "stock": 66,
+   "soldCount": 150,
+   "viewCount": 680,
+   "badge": "BESTSELLER",
+   "categoryId": 2,
+   "storeId": 3,
+   "createdRank": 1,
+   "images": [
+    {
+     "id": 55,
+     "imageUrl": "https://images.unsplash.com/photo-1578681994506-b8f463449011?auto=format&fit=crop&w=1200&q=80",
+     "displayOrder": 1
+    }
+   ],
+   "variants": [
+    {
+     "id": 3,
+     "variantType": "BEDEN",
+     "variantValue": "L",
+     "stock": 19
+    },
+    {
+     "id": 19,
+     "variantType": "BEDEN",
+     "variantValue": "M",
+     "stock": 20
+    },
+    {
+     "id": 12,
+     "variantType": "BEDEN",
+     "variantValue": "S",
+     "stock": 15
+    },
+    {
+     "id": 18,
+     "variantType": "BEDEN",
+     "variantValue": "XL",
+     "stock": 14
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "name": "Oversize Gömlek",
+   "slug": "oversize-shirt",
+   "description": "Modern kombinler için dökümlü ve hafif oversize gömlek.",
+   "priceCents": 79990,
+   "stock": 58,
+   "soldCount": 125,
+   "viewCount": 620,
+   "badge": "FEATURED",
+   "categoryId": 2,
+   "storeId": 4,
+   "createdRank": 1,
+   "images": [
+    {
+     "id": 56,
+     "imageUrl": "https://images.unsplash.com/photo-1603252109303-2751441dd157?auto=format&fit=crop&w=1200&q=80",
+     "displayOrder": 1
+    }
+   ],
+   "variants": []
+  },
+  {
+   "id": 45,
+   "name": "Yüksek Bel Tayt",
+   "slug": "high-waist-leggings",
+   "description": "Antrenman ve günlük kullanım için esnek kumaş tayt.",
+   "priceCents": 53990,
+   "stock": 84,
+   "soldCount": 210,
+   "viewCount": 890,
+   "badge": null,
+   "categoryId": 2,
+   "storeId": 1,
+   "createdRank": 1,
+   "images": [
+    {
+     "id": 57,
+     "imageUrl": "https://static.ticimax.cloud/59684/uploads/urunresimleri/buyuk/dikisli-yuksek-bel-tayt-siyah-tayt-mod-40441-.jpg",
+     "displayOrder": 1
+    }
+   ],
+   "variants": [
+    {
+     "id": 16,
+     "variantType": "BEDEN",
+     "variantValue": "L",
+     "stock": 21
+    },
+    {
+     "id": 2,
+     "variantType": "BEDEN",
+     "variantValue": "M",
+     "stock": 23
+    },
+    {
+     "id": 10,
+     "variantType": "BEDEN",
+     "variantValue": "S",
+     "stock": 18
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "name": "Kanvas Omuz Çantası",
+   "slug": "canvas-shoulder-bag",
+   "description": "Şehir içi kullanım için hafif ve dayanıklı kanvas çanta.",
+   "priceCents": 64990,
+   "stock": 73,
+   "soldCount": 167,
+   "viewCount": 760,
+   "badge": "FREE_SHIPPING",
+   "categoryId": 2,
+   "storeId": 2,
+   "createdRank": 1,
+   "images": [
+    {
+     "id": 58,
+     "imageUrl": "https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=1200&q=80",
+     "displayOrder": 1
+    }
+   ],
+   "variants": [
+    {
+     "id": 17,
+     "variantType": "BOYUT",
+     "variantValue": "Standart",
+     "stock": 20
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "name": "Spor Şort",
+   "slug": "active-sport-shorts",
+   "description": "Nefes alabilir kumaş yapısına sahip spor şort.",
+   "priceCents": 43990,
+   "stock": 91,
+   "soldCount": 188,
+   "viewCount": 810,
+   "badge": null,
+   "categoryId": 2,
+   "storeId": 3,
+   "createdRank": 1,
+   "images": [
+    {
+     "id": 59,
+     "imageUrl": "https://images.unsplash.com/photo-1591195853828-11db59a44f6b?auto=format&fit=crop&w=1200&q=80",
+     "displayOrder": 1
+    }
+   ],
+   "variants": [
+    {
+     "id": 14,
+     "variantType": "BEDEN",
+     "variantValue": "L",
+     "stock": 16
+    },
+    {
+     "id": 7,
+     "variantType": "BEDEN",
+     "variantValue": "M",
+     "stock": 18
+    },
+    {
+     "id": 1,
+     "variantType": "BEDEN",
+     "variantValue": "S",
+     "stock": 14
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "name": "Günlük Şapka",
+   "slug": "daily-cap",
+   "description": "Ayarlanabilir yapıda, sade tasarımlı günlük şapka.",
+   "priceCents": 27990,
+   "stock": 110,
+   "soldCount": 220,
+   "viewCount": 920,
+   "badge": "NEW",
+   "categoryId": 2,
+   "storeId": 4,
+   "createdRank": 1,
+   "images": [
+    {
+     "id": 60,
+     "imageUrl": "https://static.ticimax.cloud/14356/uploads/urunresimleri/buyuk/adidas-kadin-gunluk-sapka-cap-it7365-2f-f41.jpg",
+     "displayOrder": 1
+    }
+   ],
+   "variants": [
+    {
+     "id": 8,
+     "variantType": "BEDEN",
+     "variantValue": "L/XL",
+     "stock": 14
+    },
+    {
+     "id": 5,
+     "variantType": "BEDEN",
+     "variantValue": "S/M",
+     "stock": 16
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "name": "Basic Triko Kazak",
+   "slug": "basic-knit-sweater",
+   "description": "Yumuşak dokulu, mevsim geçişlerine uygun triko kazak.",
+   "priceCents": 85990,
+   "stock": 57,
+   "soldCount": 133,
+   "viewCount": 640,
+   "badge": "FEATURED",
+   "categoryId": 2,
+   "storeId": 1,
+   "createdRank": 1,
+   "images": [
+    {
+     "id": 61,
+     "imageUrl": "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=1200&q=80",
+     "displayOrder": 1
+    }
+   ],
+   "variants": []
+  },
+  {
+   "id": 50,
+   "name": "Su Geçirmez Rüzgarlık",
+   "slug": "water-resistant-windbreaker",
+   "description": "Hafif yağışlarda koruma sağlayan suya dayanıklı rüzgarlık.",
+   "priceCents": 126990,
+   "stock": 46,
+   "soldCount": 102,
+   "viewCount": 560,
+   "badge": "DISCOUNTED",
+   "categoryId": 2,
+   "storeId": 2,
+   "createdRank": 1,
+   "images": [
+    {
+     "id": 62,
+     "imageUrl": "https://images.unsplash.com/photo-1611308725032-74f0a551d018?auto=format&fit=crop&w=1200&q=80",
+     "displayOrder": 1
+    }
+   ],
+   "variants": []
+  },
+  {
+   "id": 51,
+   "name": "Günlük Çorap 5li Paket",
+   "slug": "daily-socks-5-pack",
+   "description": "Uzun süreli konfor sunan pamuklu günlük çorap paketi.",
+   "priceCents": 23990,
+   "stock": 140,
+   "soldCount": 260,
+   "viewCount": 980,
+   "badge": "BESTSELLER",
+   "categoryId": 2,
+   "storeId": 3,
+   "createdRank": 1,
+   "images": [
+    {
+     "id": 63,
+     "imageUrl": "https://images.unsplash.com/photo-1615486364462-ef6363adbc18?auto=format&fit=fill&fill=solid&fill-color=ffffff&w=1200&h=1200&q=80",
+     "displayOrder": 1
+    }
+   ],
+   "variants": [
+    {
+     "id": 15,
+     "variantType": "NUMARA",
+     "variantValue": "39-42",
+     "stock": 26
+    },
+    {
+     "id": 13,
+     "variantType": "NUMARA",
+     "variantValue": "43-46",
+     "stock": 22
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "name": "Deri Kartlık",
+   "slug": "leather-card-holder",
+   "description": "İnce formda taşınabilir, çok gözlü deri kartlık.",
+   "priceCents": 34990,
+   "stock": 87,
+   "soldCount": 144,
+   "viewCount": 670,
+   "badge": "FREE_SHIPPING",
+   "categoryId": 2,
+   "storeId": 4,
+   "createdRank": 1,
+   "images": [
+    {
+     "id": 64,
+     "imageUrl": "https://www.tesbihcibaba.com.tr/mandarin-full-grain-fermuarli-erkek-deri-kartlik-12618-455181-12-B.jpg",
+     "displayOrder": 1
+    }
+   ],
+   "variants": []
+  },
+  {
+   "id": 53,
+   "name": "Steam Cüzdan Kodu 10 USD",
+   "slug": "steam-wallet-code-10-usd",
+   "description": "Steam hesabına bakiye yüklemek için dijital cüzdan kodu.",
+   "priceCents": 84990,
+   "stock": 250,
+   "soldCount": 410,
+   "viewCount": 1200,
+   "badge": "BESTSELLER",
+   "categoryId": 5,
+   "storeId": 1,
+   "createdRank": 2,
+   "images": [
+    {
+     "id": 65,
+     "imageUrl": "/assets/products/digital-codes/steam-10-usd.webp",
+     "displayOrder": 1
+    }
+   ],
+   "variants": []
+  },
+  {
+   "id": 54,
+   "name": "Steam Cüzdan Kodu 20 USD",
+   "slug": "steam-wallet-code-20-usd",
+   "description": "Dijital teslimata uygun 20 USD tutarında cüzdan kodu.",
+   "priceCents": 114990,
+   "stock": 180,
+   "soldCount": 300,
+   "viewCount": 950,
+   "badge": null,
+   "categoryId": 5,
+   "storeId": 1,
+   "createdRank": 2,
+   "images": [
+    {
+     "id": 66,
+     "imageUrl": "/assets/products/digital-codes/steam-20-usd.webp",
+     "displayOrder": 1
+    }
+   ],
+   "variants": []
+  },
+  {
+   "id": 55,
+   "name": "Google Play Hediye Kartı 250 TL",
+   "slug": "google-play-gift-card-250-tl",
+   "description": "Uygulama, oyun ve dijital içerikler için hediye kartı.",
+   "priceCents": 33990,
+   "stock": 220,
+   "soldCount": 360,
+   "viewCount": 1040,
+   "badge": "FEATURED",
+   "categoryId": 5,
+   "storeId": 2,
+   "createdRank": 2,
+   "images": [
+    {
+     "id": 67,
+     "imageUrl": "/assets/products/digital-codes/google-play-250-tl.webp",
+     "displayOrder": 1
+    }
+   ],
+   "variants": []
+  },
+  {
+   "id": 56,
+   "name": "Xbox Game Pass Ultimate 1 Aylık",
+   "slug": "xbox-game-pass-ultimate-1-month",
+   "description": "Konsol ve PC oyun deneyimi için 1 aylık dijital üyelik kodu.",
+   "priceCents": 54900,
+   "stock": 140,
+   "soldCount": 240,
+   "viewCount": 870,
+   "badge": "NEW",
+   "categoryId": 5,
+   "storeId": 2,
+   "createdRank": 2,
+   "images": [
+    {
+     "id": 68,
+     "imageUrl": "/assets/products/digital-codes/xbox-game-pass-1-month.webp",
+     "displayOrder": 1
+    }
+   ],
+   "variants": []
+  },
+  {
+   "id": 57,
+   "name": "PlayStation Store Hediye Kartı 250 TL",
+   "slug": "playstation-store-gift-card-250-tl",
+   "description": "PlayStation Store alışverişlerinde kullanılabilen dijital hediye kartı.",
+   "priceCents": 34990,
+   "stock": 165,
+   "soldCount": 280,
+   "viewCount": 910,
+   "badge": null,
+   "categoryId": 5,
+   "storeId": 3,
+   "createdRank": 2,
+   "images": [
+    {
+     "id": 69,
+     "imageUrl": "/assets/products/digital-codes/playstation-250-tl.webp",
+     "displayOrder": 1
+    }
+   ],
+   "variants": []
+  },
+  {
+   "id": 58,
+   "name": "Razer Gold E-Pin 500 TL",
+   "slug": "razer-gold-e-pin-500-tl",
+   "description": "Oyun içi satın alımlar için kullanılabilen dijital e-pin.",
+   "priceCents": 63990,
+   "stock": 130,
+   "soldCount": 210,
+   "viewCount": 790,
+   "badge": "FREE_SHIPPING",
+   "categoryId": 5,
+   "storeId": 3,
+   "createdRank": 2,
+   "images": [
+    {
+     "id": 70,
+     "imageUrl": "/assets/products/digital-codes/razer-gold-500-tl.webp",
+     "displayOrder": 1
+    }
+   ],
+   "variants": []
+  },
+  {
+   "id": 59,
+   "name": "Riot Points Dijital Kod",
+   "slug": "riot-points-digital-code",
+   "description": "Popüler oyun içi içerikler için dijital puan kodu.",
+   "priceCents": 46990,
+   "stock": 190,
+   "soldCount": 330,
+   "viewCount": 990,
+   "badge": "BESTSELLER",
+   "categoryId": 5,
+   "storeId": 4,
+   "createdRank": 2,
+   "images": [
+    {
+     "id": 71,
+     "imageUrl": "/assets/products/digital-codes/riot-points.webp",
+     "displayOrder": 1
+    }
+   ],
+   "variants": []
+  },
+  {
+   "id": 60,
+   "name": "Nintendo eShop Hediye Kartı 20 USD",
+   "slug": "nintendo-eshop-gift-card-20-usd",
+   "description": "Nintendo eShop hesabında kullanılabilen dijital hediye kartı.",
+   "priceCents": 109990,
+   "stock": 95,
+   "soldCount": 170,
+   "viewCount": 640,
+   "badge": null,
+   "categoryId": 5,
+   "storeId": 4,
+   "createdRank": 2,
+   "images": [
+    {
+     "id": 72,
+     "imageUrl": "/assets/products/digital-codes/nintendo-eshop-20-usd.webp",
+     "displayOrder": 1
+    }
+   ],
+   "variants": []
+  }
+ ],
+ "coupons": [
+  {
+   "code": "N11WELCOME",
+   "discountType": "PERCENT",
+   "discountValue": 10,
+   "minCents": 10000,
+   "maxCents": 10000,
+   "productId": null
+  },
+  {
+   "code": "TECH50",
+   "discountType": "FIXED",
+   "discountValue": 50,
+   "minCents": 30000,
+   "maxCents": null,
+   "productId": null
+  },
+  {
+   "code": "MONITOR500",
+   "discountType": "FIXED",
+   "discountValue": 500,
+   "minCents": 300000,
+   "maxCents": null,
+   "productId": 21
+  },
+  {
+   "code": "SSD10",
+   "discountType": "PERCENT",
+   "discountValue": 10,
+   "minCents": 150000,
+   "maxCents": 35000,
+   "productId": 22
+  },
+  {
+   "code": "ACTION300",
+   "discountType": "FIXED",
+   "discountValue": 300,
+   "minCents": 120000,
+   "maxCents": null,
+   "productId": 14
+  }
+ ],
+ "reviews": [
+  {
+   "id": 39,
+   "productId": 51,
+   "author": "Ceren Polat",
+   "rating": 5,
+   "comment": "Beşli paket fiyatına göre mantıklı, pamuk oranı yüksek hissediliyor.",
+   "ageHours": 51
+  },
+  {
+   "id": 38,
+   "productId": 47,
+   "author": "Can Öztürk",
+   "rating": 5,
+   "comment": "Antrenmanda teri iyi yönetiyor, bel lastiği sıkmıyor.",
+   "ageHours": 75
+  },
+  {
+   "id": 109,
+   "productId": 45,
+   "author": "Ece Şahin",
+   "rating": 3,
+   "comment": "Kumaş kaliteli ancak beden kalıbı biraz dar, iade değişime gitmek zorunda kaldım.",
+   "ageHours": 75
+  },
+  {
+   "id": 37,
+   "productId": 43,
+   "author": "Burak Aydın",
+   "rating": 4,
+   "comment": "Hoodie günlük kullanım için ideal; tam kışlık değil ama katmanlamaya uygun.",
+   "ageHours": 99
+  },
+  {
+   "id": 103,
+   "productId": 31,
+   "author": "Deniz Arslan",
+   "rating": 2,
+   "comment": "Bazı bölümler tekrarlı, daha sistematik bir ilerleyiş bekliyordum.",
+   "ageHours": 99
+  },
+  {
+   "id": 108,
+   "productId": 51,
+   "author": "Selin Demir",
+   "rating": 2,
+   "comment": "Kumaş başlarda iyi ama birkaç yıkamadan sonra elastikiyet azaldı.",
+   "ageHours": 99
+  },
+  {
+   "id": 111,
+   "productId": 54,
+   "author": "Baran Yalçın",
+   "rating": 2,
+   "comment": "Kod çalıştı ama teslim süresi bir miktar uzundu, dijital üründe daha hızlı bekliyordum.",
+   "ageHours": 99
+  },
+  {
+   "id": 113,
+   "productId": 1,
+   "author": "Nilay Özkan",
+   "rating": 3,
+   "comment": "Ses performansı iyi ama uzun toplantılarda kulak yastıkları biraz terletiyor.",
+   "ageHours": 99
+  },
+  {
+   "id": 36,
+   "productId": 39,
+   "author": "Elif Şahin",
+   "rating": 5,
+   "comment": "Vazolar salon rafına tam uydu, seramik işçiliği düzgün.",
+   "ageHours": 123
+  },
+  {
+   "id": 107,
+   "productId": 48,
+   "author": "Kerem Aydın",
+   "rating": 2,
+   "comment": "Fotoğraftaki tonla gelen ürün rengi farklıydı, beklentimi düşürdü.",
+   "ageHours": 123
+  },
+  {
+   "id": 110,
+   "productId": 24,
+   "author": "Mert Kaya",
+   "rating": 1,
+   "comment": "İçerik beklentime göre çok yüzeysel kaldı, pratik örnek sayısı az.",
+   "ageHours": 123
+  },
+  {
+   "id": 116,
+   "productId": 35,
+   "author": "Baran Yalçın",
+   "rating": 3,
+   "comment": "Işık tonu güzel ama gövde açı ayarı daha sert olabilir.",
+   "ageHours": 123
+  },
+  {
+   "id": 35,
+   "productId": 35,
+   "author": "Ayşe Yılmaz",
+   "rating": 5,
+   "comment": "Işık sıcaklığı göz yormuyor, gövde minimal ve stabil.",
+   "ageHours": 147
+  },
+  {
+   "id": 61,
+   "productId": 42,
+   "author": "Emre Yıldız",
+   "rating": 4,
+   "comment": "Mutfakta alan kazandırdı, kurulum adımı kolaydı.",
+   "ageHours": 147
+  },
+  {
+   "id": 89,
+   "productId": 60,
+   "author": "Emre Yıldız",
+   "rating": 4,
+   "comment": "Kod sorunsuz çalıştı, bölge notu faydalı olur.",
+   "ageHours": 147
+  },
+  {
+   "id": 102,
+   "productId": 3,
+   "author": "Deniz Arslan",
+   "rating": 3,
+   "comment": "Kapasite idare eder ama beklediğimden ağır, günlük taşımada pratik gelmedi.",
+   "ageHours": 147
+  },
+  {
+   "id": 112,
+   "productId": 60,
+   "author": "Ceren Polat",
+   "rating": 2,
+   "comment": "Bölge uyumluluğu notu daha belirgin olmalı, ilk denemede sorun yaşadım.",
+   "ageHours": 147
+  },
+  {
+   "id": 114,
+   "productId": 10,
+   "author": "Emre Yıldız",
+   "rating": 3,
+   "comment": "Temel seviye için iyi fakat ileri seviye okuyucuya kısa gelebilir.",
+   "ageHours": 147
+  },
+  {
+   "id": 34,
+   "productId": 31,
+   "author": "Mehmet Kaya",
+   "rating": 5,
+   "comment": "Takım içi test standardı bölümü doğrudan checklist olarak kullanıldı.",
+   "ageHours": 171
+  },
+  {
+   "id": 71,
+   "productId": 60,
+   "author": "Nilay Özkan",
+   "rating": 3,
+   "comment": "Teslimat tamamdı, bölge uyumluluğu bilgisinin daha belirgin olması iyi olur.",
+   "ageHours": 171
+  },
+  {
+   "id": 85,
+   "productId": 56,
+   "author": "Nilay Özkan",
+   "rating": 4,
+   "comment": "Üyelik aktivasyonu sorunsuz, süre bilgisi net.",
+   "ageHours": 171
+  },
+  {
+   "id": 94,
+   "productId": 37,
+   "author": "Nilay Özkan",
+   "rating": 4,
+   "comment": "Kapaklar sağlam, mutfakta düzen açısından faydalı oldu.",
+   "ageHours": 171
+  },
+  {
+   "id": 100,
+   "productId": 58,
+   "author": "Mert Kaya",
+   "rating": 4,
+   "comment": "Kod kısa sürede geldi, ödeme sonrası bekleme yaşamadım.",
+   "ageHours": 171
+  },
+  {
+   "id": 104,
+   "productId": 18,
+   "author": "Derya Aksoy",
+   "rating": 3,
+   "comment": "Kurulum tamamlandı ama uygulama eşleştirmesi ilk denemede stabil değildi.",
+   "ageHours": 171
+  },
+  {
+   "id": 115,
+   "productId": 29,
+   "author": "Ceren Polat",
+   "rating": 2,
+   "comment": "Bazı bölümlerde açıklama yoğun, örnek sorgu adedi daha fazla olmalıydı.",
+   "ageHours": 171
+  },
+  {
+   "id": 33,
+   "productId": 27,
+   "author": "Zeynep Demir",
+   "rating": 5,
+   "comment": "Tasarım desenlerini hızlı tekrar için tam aradığım sade anlatım.",
+   "ageHours": 195
+  },
+  {
+   "id": 70,
+   "productId": 56,
+   "author": "Ceren Polat",
+   "rating": 5,
+   "comment": "Kod aktivasyonu sorunsuz, ürün açıklamasıyla uyumlu.",
+   "ageHours": 195
+  },
+  {
+   "id": 87,
+   "productId": 58,
+   "author": "Baran Yalçın",
+   "rating": 4,
+   "comment": "Kod teslimatı beklediğimden hızlıydı, akışta sorun yaşamadım.",
+   "ageHours": 195
+  },
+  {
+   "id": 97,
+   "productId": 46,
+   "author": "Ceren Polat",
+   "rating": 4,
+   "comment": "Dikiş kalitesi iyi, günlük eşya taşımak için ideal hacimde.",
+   "ageHours": 195
+  },
+  {
+   "id": 99,
+   "productId": 57,
+   "author": "Emre Yıldız",
+   "rating": 4,
+   "comment": "Kod aktivasyonu kolaydı, ürün açıklaması yeterliydi.",
+   "ageHours": 195
+  },
+  {
+   "id": 106,
+   "productId": 36,
+   "author": "Nilay Özkan",
+   "rating": 3,
+   "comment": "Yüzey güzel ama kenar finişajı daha iyi olabilirdi.",
+   "ageHours": 195
+  },
+  {
+   "id": 32,
+   "productId": 23,
+   "author": "Ece Şahin",
+   "rating": 5,
+   "comment": "Clean Architecture örnekleri gerçek senaryoya yakın, takım içi okuma yaptık.",
+   "ageHours": 219
+  },
+  {
+   "id": 69,
+   "productId": 55,
+   "author": "Baran Yalçın",
+   "rating": 4,
+   "comment": "Teslimat beklediğim hızda geldi, kullanım adımları anlaşılır.",
+   "ageHours": 219
+  },
+  {
+   "id": 86,
+   "productId": 57,
+   "author": "Derya Aksoy",
+   "rating": 4,
+   "comment": "PS Store tarafında sorunsuz aktif oldu.",
+   "ageHours": 219
+  },
+  {
+   "id": 95,
+   "productId": 38,
+   "author": "Baran Yalçın",
+   "rating": 4,
+   "comment": "Kumaş dokusu güzel, renkler ürün fotolarıyla uyumlu.",
+   "ageHours": 219
+  },
+  {
+   "id": 101,
+   "productId": 59,
+   "author": "Nilay Özkan",
+   "rating": 4,
+   "comment": "Teslim edilen kod sorunsuz çalıştı, bakiye hızlı yansıdı.",
+   "ageHours": 219
+  },
+  {
+   "id": 105,
+   "productId": 33,
+   "author": "Emre Yıldız",
+   "rating": 2,
+   "comment": "En küçük boy beklediğimden ince geldi, uzun ömür konusunda emin olamadım.",
+   "ageHours": 219
+  },
+  {
+   "id": 31,
+   "productId": 19,
+   "author": "Can Öztürk",
+   "rating": 4,
+   "comment": "Tuş sesi net, TKL düzeni masada yer kazandırdı; tuş kapları biraz parlak.",
+   "ageHours": 243
+  },
+  {
+   "id": 68,
+   "productId": 54,
+   "author": "Derya Aksoy",
+   "rating": 4,
+   "comment": "Dijital teslimat akışında kod kısmı net, deneyim akıcıydı.",
+   "ageHours": 243
+  },
+  {
+   "id": 83,
+   "productId": 55,
+   "author": "Ece Şahin",
+   "rating": 4,
+   "comment": "Teslimat hızı iyi, kod formatı anlaşılır.",
+   "ageHours": 243
+  },
+  {
+   "id": 92,
+   "productId": 27,
+   "author": "Emre Yıldız",
+   "rating": 4,
+   "comment": "Konu özetleri pratik, tekrar için hızlı okunuyor.",
+   "ageHours": 243
+  },
+  {
+   "id": 93,
+   "productId": 20,
+   "author": "Derya Aksoy",
+   "rating": 4,
+   "comment": "Uzun kullanımda ele oturuşu rahat, tıklama hissi net.",
+   "ageHours": 243
+  },
+  {
+   "id": 30,
+   "productId": 15,
+   "author": "Burak Aydın",
+   "rating": 5,
+   "comment": "Telefonu koyar koymaz şarj başlıyor, gece başucunda kullanıyorum.",
+   "ageHours": 267
+  },
+  {
+   "id": 67,
+   "productId": 53,
+   "author": "Kerem Aydın",
+   "rating": 5,
+   "comment": "Kod teslimi hızlıydı, demo akışta aktivasyon sorunsuz ilerledi.",
+   "ageHours": 267
+  },
+  {
+   "id": 79,
+   "productId": 43,
+   "author": "Ceren Polat",
+   "rating": 4,
+   "comment": "Kumaş yumuşak, beden ölçüsü ürün açıklamasıyla uyumlu.",
+   "ageHours": 267
+  },
+  {
+   "id": 80,
+   "productId": 53,
+   "author": "Deniz Arslan",
+   "rating": 4,
+   "comment": "Bakiyeye sorunsuz tanımlandı, açıklama ile uyumlu.",
+   "ageHours": 267
+  },
+  {
+   "id": 90,
+   "productId": 1,
+   "author": "Kerem Aydın",
+   "rating": 5,
+   "comment": "Bağlantı stabil, ses seviyesi ve bass dengesi başarılı.",
+   "ageHours": 267
+  },
+  {
+   "id": 29,
+   "productId": 9,
+   "author": "Elif Şahin",
+   "rating": 5,
+   "comment": "Masa üstü düzeni için ideal, ahşap yüzey düzgün zımparalanmış.",
+   "ageHours": 291
+  },
+  {
+   "id": 55,
+   "productId": 11,
+   "author": "Ece Şahin",
+   "rating": 4,
+   "comment": "Java tarafında temel konuları toparlamak için iyi bir kaynak.",
+   "ageHours": 291
+  },
+  {
+   "id": 76,
+   "productId": 33,
+   "author": "Derya Aksoy",
+   "rating": 4,
+   "comment": "Set olması pratik, farklı boylar mutfakta işe yarıyor.",
+   "ageHours": 291
+  },
+  {
+   "id": 88,
+   "productId": 59,
+   "author": "Kerem Aydın",
+   "rating": 4,
+   "comment": "RP kodu hızlı geldi, hesapta doğru bakiyeye dönüştü.",
+   "ageHours": 291
+  },
+  {
+   "id": 98,
+   "productId": 47,
+   "author": "Ece Şahin",
+   "rating": 4,
+   "comment": "Hareket rahatlığı iyi, spor sırasında konforlu hissettirdi.",
+   "ageHours": 291
+  },
+  {
+   "id": 28,
+   "productId": 8,
+   "author": "Ayşe Yılmaz",
+   "rating": 4,
+   "comment": "Çarşaf pamuklu hissi güzel; ilk yıkamada çok hafif çekme oldu, ütüyle düzeldi.",
+   "ageHours": 315
+  },
+  {
+   "id": 66,
+   "productId": 30,
+   "author": "Selin Demir",
+   "rating": 5,
+   "comment": "API sözleşmesi ve hata yanıtı yaklaşımı çok net anlatılmış.",
+   "ageHours": 315
+  },
+  {
+   "id": 84,
+   "productId": 55,
+   "author": "Selin Demir",
+   "rating": 5,
+   "comment": "Kod anında geldi, mobilde kullanması pratikti.",
+   "ageHours": 315
+  },
+  {
+   "id": 91,
+   "productId": 8,
+   "author": "Selin Demir",
+   "rating": 4,
+   "comment": "Kumaş yumuşak, ölçü yatakla uyumlu çıktı.",
+   "ageHours": 315
+  },
+  {
+   "id": 27,
+   "productId": 7,
+   "author": "Mehmet Kaya",
+   "rating": 5,
+   "comment": "Seramik parlaklığı şık, tabaklar bulaşık makinesinde çizilmedi.",
+   "ageHours": 339
+  },
+  {
+   "id": 56,
+   "productId": 28,
+   "author": "Deniz Arslan",
+   "rating": 4,
+   "comment": "Başlangıç için gayet açık, bazı bölümler biraz daha detaylı olabilirdi.",
+   "ageHours": 339
+  },
+  {
+   "id": 74,
+   "productId": 15,
+   "author": "Baran Yalçın",
+   "rating": 4,
+   "comment": "Masada düzen sağlıyor, şarj hızı beklentimi karşıladı.",
+   "ageHours": 339
+  },
+  {
+   "id": 81,
+   "productId": 53,
+   "author": "Mert Kaya",
+   "rating": 5,
+   "comment": "Kod teslimatı çok hızlıydı, aktivasyon adımları netti.",
+   "ageHours": 339
+  },
+  {
+   "id": 96,
+   "productId": 41,
+   "author": "Deniz Arslan",
+   "rating": 4,
+   "comment": "Katlanır yapısı depolamada avantaj sağlıyor, malzeme yeterli.",
+   "ageHours": 339
+  },
+  {
+   "id": 26,
+   "productId": 50,
+   "author": "Mehmet Kaya",
+   "rating": 5,
+   "comment": "Hafif yağmurda suyu üzerinde tuttu, katlanınca çantaya sığdı.",
+   "ageHours": 363
+  },
+  {
+   "id": 57,
+   "productId": 29,
+   "author": "Mert Kaya",
+   "rating": 5,
+   "comment": "Index ve query planı bölümü doğrudan işime yaradı.",
+   "ageHours": 363
+  },
+  {
+   "id": 78,
+   "productId": 48,
+   "author": "Deniz Arslan",
+   "rating": 4,
+   "comment": "Kalıbı rahat, kumaşı günlük kullanım için uygun.",
+   "ageHours": 363
+  },
+  {
+   "id": 25,
+   "productId": 46,
+   "author": "Zeynep Demir",
+   "rating": 5,
+   "comment": "Omuz askısı rahat, laptop ve defter için yeterli hacim; kanvas dayanıklı.",
+   "ageHours": 387
+  },
+  {
+   "id": 65,
+   "productId": 23,
+   "author": "Emre Yıldız",
+   "rating": 4,
+   "comment": "Konu anlatımı sade, örnekler pratikte doğrudan karşılık buluyor.",
+   "ageHours": 387
+  },
+  {
+   "id": 82,
+   "productId": 54,
+   "author": "Ceren Polat",
+   "rating": 5,
+   "comment": "Kod hemen tanımlandı, ürün açıklaması yeterliydi.",
+   "ageHours": 387
+  },
+  {
+   "id": 117,
+   "productId": 1,
+   "author": "Zeynep Demir",
+   "rating": 5,
+   "comment": "Fiyat/performans dengesi iyi, günlük kullanımda beklentiyi karşılıyor.",
+   "ageHours": 387
+  },
+  {
+   "id": 118,
+   "productId": 2,
+   "author": "Mehmet Kaya",
+   "rating": 5,
+   "comment": "Fiyat/performans dengesi iyi, günlük kullanımda beklentiyi karşılıyor.",
+   "ageHours": 387
+  },
+  {
+   "id": 121,
+   "productId": 3,
+   "author": "Burak Aydın",
+   "rating": 5,
+   "comment": "Fiyat/performans dengesi iyi, günlük kullanımda beklentiyi karşılıyor.",
+   "ageHours": 387
+  },
+  {
+   "id": 122,
+   "productId": 4,
+   "author": "Can Öztürk",
+   "rating": 5,
+   "comment": "Fiyat/performans dengesi iyi, günlük kullanımda beklentiyi karşılıyor.",
+   "ageHours": 387
+  },
+  {
+   "id": 123,
+   "productId": 5,
+   "author": "Emre Yıldız",
+   "rating": 5,
+   "comment": "Fiyat/performans dengesi iyi, günlük kullanımda beklentiyi karşılıyor.",
+   "ageHours": 387
+  },
+  {
+   "id": 126,
+   "productId": 6,
+   "author": "Mert Kaya",
+   "rating": 5,
+   "comment": "Fiyat/performans dengesi iyi, günlük kullanımda beklentiyi karşılıyor.",
+   "ageHours": 387
+  },
+  {
+   "id": 129,
+   "productId": 7,
+   "author": "Kerem Aydın",
+   "rating": 5,
+   "comment": "Fiyat/performans dengesi iyi, günlük kullanımda beklentiyi karşılıyor.",
+   "ageHours": 387
+  },
+  {
+   "id": 132,
+   "productId": 8,
+   "author": "Zeynep Demir",
+   "rating": 5,
+   "comment": "Fiyat/performans dengesi iyi, günlük kullanımda beklentiyi karşılıyor.",
+   "ageHours": 387
+  },
+  {
+   "id": 134,
+   "productId": 9,
+   "author": "Ayşe Yılmaz",
+   "rating": 5,
+   "comment": "Fiyat/performans dengesi iyi, günlük kullanımda beklentiyi karşılıyor.",
+   "ageHours": 387
+  },
+  {
+   "id": 135,
+   "productId": 10,
+   "author": "Burak Aydın",
+   "rating": 5,
+   "comment": "Naming ve method boyutu kısımları yeni başlayanlar için çok net, tekrar okunası bir kaynak.",
+   "ageHours": 387
+  },
+  {
+   "id": 136,
+   "productId": 11,
+   "author": "Can Öztürk",
+   "rating": 5,
+   "comment": "Stream API ve Optional kısımları güncel Java kodu yazarken çok iş görüyor.",
+   "ageHours": 387
+  },
+  {
+   "id": 138,
+   "productId": 12,
+   "author": "Emre Yıldız",
+   "rating": 5,
+   "comment": "Starter yapısı ve konfigürasyon sırası net; yeni proje açılışında hata payını azaltıyor.",
+   "ageHours": 387
+  },
+  {
+   "id": 141,
+   "productId": 13,
+   "author": "Mert Kaya",
+   "rating": 5,
+   "comment": "Fiyat/performans dengesi iyi, günlük kullanımda beklentiyi karşılıyor.",
+   "ageHours": 387
+  },
+  {
+   "id": 144,
+   "productId": 14,
+   "author": "Kerem Aydın",
+   "rating": 5,
+   "comment": "Fiyat/performans dengesi iyi, günlük kullanımda beklentiyi karşılıyor.",
+   "ageHours": 387
+  },
+  {
+   "id": 147,
+   "productId": 15,
+   "author": "Zeynep Demir",
+   "rating": 5,
+   "comment": "Fiyat/performans dengesi iyi, günlük kullanımda beklentiyi karşılıyor.",
+   "ageHours": 387
+  },
+  {
+   "id": 149,
+   "productId": 16,
+   "author": "Ayşe Yılmaz",
+   "rating": 5,
+   "comment": "Fiyat/performans dengesi iyi, günlük kullanımda beklentiyi karşılıyor.",
+   "ageHours": 387
+  },
+  {
+   "id": 151,
+   "productId": 17,
+   "author": "Burak Aydın",
+   "rating": 5,
+   "comment": "Fiyat/performans dengesi iyi, günlük kullanımda beklentiyi karşılıyor.",
+   "ageHours": 387
+  },
+  {
+   "id": 153,
+   "productId": 18,
+   "author": "Baran Yalçın",
+   "rating": 5,
+   "comment": "Fiyat/performans dengesi iyi, günlük kullanımda beklentiyi karşılıyor.",
+   "ageHours": 387
+  },
+  {
+   "id": 154,
+   "productId": 19,
+   "author": "Emre Yıldız",
+   "rating": 5,
+   "comment": "Fiyat/performans dengesi iyi, günlük kullanımda beklentiyi karşılıyor.",
+   "ageHours": 387
+  },
+  {
+   "id": 157,
+   "productId": 20,
+   "author": "Mert Kaya",
+   "rating": 5,
+   "comment": "Fiyat/performans dengesi iyi, günlük kullanımda beklentiyi karşılıyor.",
+   "ageHours": 387
+  },
+  {
+   "id": 159,
+   "productId": 21,
+   "author": "Derya Aksoy",
+   "rating": 5,
+   "comment": "Fiyat/performans dengesi iyi, günlük kullanımda beklentiyi karşılıyor.",
+   "ageHours": 387
+  },
+  {
+   "id": 162,
+   "productId": 22,
+   "author": "Nilay Özkan",
+   "rating": 5,
+   "comment": "Fiyat/performans dengesi iyi, günlük kullanımda beklentiyi karşılıyor.",
+   "ageHours": 387
+  },
+  {
+   "id": 164,
+   "productId": 23,
+   "author": "Ayşe Yılmaz",
+   "rating": 5,
+   "comment": "Katmanlar arası bağımlılık anlatımı temiz; ekipte refactor planına doğrudan katkısı oldu.",
+   "ageHours": 387
+  },
+  {
+   "id": 166,
+   "productId": 24,
+   "author": "Burak Aydın",
+   "rating": 5,
+   "comment": "Code smell -> refactor adımlarını net bağlıyor; eski modülleri sadeleştirmede yardımcı oldu.",
+   "ageHours": 387
+  },
+  {
+   "id": 168,
+   "productId": 25,
+   "author": "Baran Yalçın",
+   "rating": 5,
+   "comment": "Bounded context örnekleri iş alanını parçalarken bakış açısı kazandırdı.",
+   "ageHours": 387
+  },
+  {
+   "id": 171,
+   "productId": 26,
+   "author": "Ece Şahin",
+   "rating": 5,
+   "comment": "Saga ve circuit breaker bölümleri dağınık servis akışını toparlamada faydalı oldu.",
+   "ageHours": 387
+  },
+  {
+   "id": 174,
+   "productId": 27,
+   "author": "Derya Aksoy",
+   "rating": 5,
+   "comment": "Factory ve Strategy özetleri karar verirken hız kazandırdı; pratikte karşılığı var.",
+   "ageHours": 387
+  },
+  {
+   "id": 176,
+   "productId": 28,
+   "author": "Selin Demir",
+   "rating": 5,
+   "comment": "Authentication flow sıralaması ve token yönetimi bölümü uygulamada doğrudan kullanıldı.",
+   "ageHours": 387
+  },
+  {
+   "id": 178,
+   "productId": 29,
+   "author": "Zeynep Demir",
+   "rating": 5,
+   "comment": "Execution plan okuma mantığı net; yavaş sorguların nedenini bulmak kolaylaştı.",
+   "ageHours": 387
+  },
+  {
+   "id": 179,
+   "productId": 30,
+   "author": "Mehmet Kaya",
+   "rating": 5,
+   "comment": "HTTP durum kodları ve hata kontratı bölümü API tutarlılığını ciddi şekilde iyileştirdi.",
+   "ageHours": 387
+  },
+  {
+   "id": 181,
+   "productId": 31,
+   "author": "Elif Şahin",
+   "rating": 5,
+   "comment": "Test piramidi ve naming örnekleri ekipte ortak test dili oluşturmaya yardım etti.",
+   "ageHours": 387
+  },
+  {
+   "id": 183,
+   "productId": 32,
+   "author": "Can Öztürk",
+   "rating": 5,
+   "comment": "Pipeline ve deployment checklist bölümleri sunum öncesi kontrol listesine dönüştü.",
+   "ageHours": 387
+  },
+  {
+   "id": 186,
+   "productId": 33,
+   "author": "Ceren Polat",
+   "rating": 5,
+   "comment": "Fiyat/performans dengesi iyi, günlük kullanımda beklentiyi karşılıyor.",
+   "ageHours": 387
+  },
+  {
+   "id": 187,
+   "productId": 34,
+   "author": "Ece Şahin",
+   "rating": 5,
+   "comment": "Fiyat/performans dengesi iyi, günlük kullanımda beklentiyi karşılıyor.",
+   "ageHours": 387
+  },
+  {
+   "id": 189,
+   "productId": 35,
+   "author": "Deniz Arslan",
+   "rating": 5,
+   "comment": "Fiyat/performans dengesi iyi, günlük kullanımda beklentiyi karşılıyor.",
+   "ageHours": 387
+  },
+  {
+   "id": 190,
+   "productId": 36,
+   "author": "Derya Aksoy",
+   "rating": 5,
+   "comment": "Fiyat/performans dengesi iyi, günlük kullanımda beklentiyi karşılıyor.",
+   "ageHours": 387
+  },
+  {
+   "id": 192,
+   "productId": 37,
+   "author": "Selin Demir",
+   "rating": 5,
+   "comment": "Fiyat/performans dengesi iyi, günlük kullanımda beklentiyi karşılıyor.",
+   "ageHours": 387
+  },
+  {
+   "id": 193,
+   "productId": 38,
+   "author": "Zeynep Demir",
+   "rating": 5,
+   "comment": "Fiyat/performans dengesi iyi, günlük kullanımda beklentiyi karşılıyor.",
+   "ageHours": 387
+  },
+  {
+   "id": 195,
+   "productId": 39,
+   "author": "Ayşe Yılmaz",
+   "rating": 5,
+   "comment": "Fiyat/performans dengesi iyi, günlük kullanımda beklentiyi karşılıyor.",
+   "ageHours": 387
+  },
+  {
+   "id": 197,
+   "productId": 40,
+   "author": "Can Öztürk",
+   "rating": 5,
+   "comment": "Fiyat/performans dengesi iyi, günlük kullanımda beklentiyi karşılıyor.",
+   "ageHours": 387
+  },
+  {
+   "id": 199,
+   "productId": 41,
+   "author": "Emre Yıldız",
+   "rating": 5,
+   "comment": "Fiyat/performans dengesi iyi, günlük kullanımda beklentiyi karşılıyor.",
+   "ageHours": 387
+  },
+  {
+   "id": 201,
+   "productId": 42,
+   "author": "Ece Şahin",
+   "rating": 5,
+   "comment": "Fiyat/performans dengesi iyi, günlük kullanımda beklentiyi karşılıyor.",
+   "ageHours": 387
+  },
+  {
+   "id": 203,
+   "productId": 43,
+   "author": "Deniz Arslan",
+   "rating": 5,
+   "comment": "Fiyat/performans dengesi iyi, günlük kullanımda beklentiyi karşılıyor.",
+   "ageHours": 387
+  },
+  {
+   "id": 205,
+   "productId": 44,
+   "author": "Kerem Aydın",
+   "rating": 5,
+   "comment": "Fiyat/performans dengesi iyi, günlük kullanımda beklentiyi karşılıyor.",
+   "ageHours": 387
+  },
+  {
+   "id": 208,
+   "productId": 45,
+   "author": "Zeynep Demir",
+   "rating": 5,
+   "comment": "Fiyat/performans dengesi iyi, günlük kullanımda beklentiyi karşılıyor.",
+   "ageHours": 387
+  },
+  {
+   "id": 209,
+   "productId": 46,
+   "author": "Mehmet Kaya",
+   "rating": 5,
+   "comment": "Fiyat/performans dengesi iyi, günlük kullanımda beklentiyi karşılıyor.",
+   "ageHours": 387
+  },
+  {
+   "id": 211,
+   "productId": 47,
+   "author": "Elif Şahin",
+   "rating": 5,
+   "comment": "Fiyat/performans dengesi iyi, günlük kullanımda beklentiyi karşılıyor.",
+   "ageHours": 387
+  },
+  {
+   "id": 213,
+   "productId": 48,
+   "author": "Can Öztürk",
+   "rating": 5,
+   "comment": "Fiyat/performans dengesi iyi, günlük kullanımda beklentiyi karşılıyor.",
+   "ageHours": 387
+  },
+  {
+   "id": 214,
+   "productId": 49,
+   "author": "Baran Yalçın",
+   "rating": 5,
+   "comment": "Fiyat/performans dengesi iyi, günlük kullanımda beklentiyi karşılıyor.",
+   "ageHours": 387
+  },
+  {
+   "id": 217,
+   "productId": 50,
+   "author": "Ece Şahin",
+   "rating": 5,
+   "comment": "Fiyat/performans dengesi iyi, günlük kullanımda beklentiyi karşılıyor.",
+   "ageHours": 387
+  },
+  {
+   "id": 220,
+   "productId": 51,
+   "author": "Derya Aksoy",
+   "rating": 5,
+   "comment": "Fiyat/performans dengesi iyi, günlük kullanımda beklentiyi karşılıyor.",
+   "ageHours": 387
+  },
+  {
+   "id": 221,
+   "productId": 52,
+   "author": "Kerem Aydın",
+   "rating": 5,
+   "comment": "Fiyat/performans dengesi iyi, günlük kullanımda beklentiyi karşılıyor.",
+   "ageHours": 387
+  },
+  {
+   "id": 224,
+   "productId": 53,
+   "author": "Zeynep Demir",
+   "rating": 5,
+   "comment": "Fiyat/performans dengesi iyi, günlük kullanımda beklentiyi karşılıyor.",
+   "ageHours": 387
+  },
+  {
+   "id": 225,
+   "productId": 54,
+   "author": "Mehmet Kaya",
+   "rating": 5,
+   "comment": "Fiyat/performans dengesi iyi, günlük kullanımda beklentiyi karşılıyor.",
+   "ageHours": 387
+  },
+  {
+   "id": 226,
+   "productId": 55,
+   "author": "Ayşe Yılmaz",
+   "rating": 5,
+   "comment": "Fiyat/performans dengesi iyi, günlük kullanımda beklentiyi karşılıyor.",
+   "ageHours": 387
+  },
+  {
+   "id": 227,
+   "productId": 56,
+   "author": "Elif Şahin",
+   "rating": 5,
+   "comment": "Fiyat/performans dengesi iyi, günlük kullanımda beklentiyi karşılıyor.",
+   "ageHours": 387
+  },
+  {
+   "id": 229,
+   "productId": 57,
+   "author": "Can Öztürk",
+   "rating": 5,
+   "comment": "Fiyat/performans dengesi iyi, günlük kullanımda beklentiyi karşılıyor.",
+   "ageHours": 387
+  },
+  {
+   "id": 231,
+   "productId": 58,
+   "author": "Emre Yıldız",
+   "rating": 5,
+   "comment": "Fiyat/performans dengesi iyi, günlük kullanımda beklentiyi karşılıyor.",
+   "ageHours": 387
+  },
+  {
+   "id": 233,
+   "productId": 59,
+   "author": "Ece Şahin",
+   "rating": 5,
+   "comment": "Fiyat/performans dengesi iyi, günlük kullanımda beklentiyi karşılıyor.",
+   "ageHours": 387
+  },
+  {
+   "id": 235,
+   "productId": 60,
+   "author": "Deniz Arslan",
+   "rating": 5,
+   "comment": "Fiyat/performans dengesi iyi, günlük kullanımda beklentiyi karşılıyor.",
+   "ageHours": 387
+  },
+  {
+   "id": 24,
+   "productId": 42,
+   "author": "Derya Aksoy",
+   "rating": 4,
+   "comment": "Tezgah üstü düzeni toparladı; montaj için kısa bir video olsa iyi olurdu.",
+   "ageHours": 411
+  },
+  {
+   "id": 62,
+   "productId": 51,
+   "author": "Nilay Özkan",
+   "rating": 4,
+   "comment": "Paket içeriği yeterli, günlük kullanımda konforlu hissettiriyor.",
+   "ageHours": 411
+  },
+  {
+   "id": 75,
+   "productId": 17,
+   "author": "Selin Demir",
+   "rating": 4,
+   "comment": "Ses seviyesi boyutuna göre yeterli, bağlantı hızlı.",
+   "ageHours": 411
+  },
+  {
+   "id": 119,
+   "productId": 2,
+   "author": "Ayşe Yılmaz",
+   "rating": 4,
+   "comment": "Genel kalite tatmin edici, kargo ve paketleme sorunsuz ulaştı.",
+   "ageHours": 411
+  },
+  {
+   "id": 124,
+   "productId": 5,
+   "author": "Ceren Polat",
+   "rating": 4,
+   "comment": "Genel kalite tatmin edici, kargo ve paketleme sorunsuz ulaştı.",
+   "ageHours": 411
+  },
+  {
+   "id": 127,
+   "productId": 6,
+   "author": "Deniz Arslan",
+   "rating": 4,
+   "comment": "Genel kalite tatmin edici, kargo ve paketleme sorunsuz ulaştı.",
+   "ageHours": 411
+  },
+  {
+   "id": 130,
+   "productId": 7,
+   "author": "Selin Demir",
+   "rating": 4,
+   "comment": "Genel kalite tatmin edici, kargo ve paketleme sorunsuz ulaştı.",
+   "ageHours": 411
+  },
+  {
+   "id": 133,
+   "productId": 8,
+   "author": "Mehmet Kaya",
+   "rating": 4,
+   "comment": "Genel kalite tatmin edici, kargo ve paketleme sorunsuz ulaştı.",
+   "ageHours": 411
+  },
+  {
+   "id": 137,
+   "productId": 11,
+   "author": "Baran Yalçın",
+   "rating": 4,
+   "comment": "Anlatım temiz, performans karşılaştırmalı benchmark bölümü eklenirse daha da güçlenir.",
+   "ageHours": 411
+  },
+  {
+   "id": 139,
+   "productId": 12,
+   "author": "Ceren Polat",
+   "rating": 4,
+   "comment": "Başlangıç için ideal; production profile ve tuning tarafı biraz daha derin olabilir.",
+   "ageHours": 411
+  },
+  {
+   "id": 142,
+   "productId": 13,
+   "author": "Deniz Arslan",
+   "rating": 4,
+   "comment": "Genel kalite tatmin edici, kargo ve paketleme sorunsuz ulaştı.",
+   "ageHours": 411
+  },
+  {
+   "id": 145,
+   "productId": 14,
+   "author": "Selin Demir",
+   "rating": 4,
+   "comment": "Genel kalite tatmin edici, kargo ve paketleme sorunsuz ulaştı.",
+   "ageHours": 411
+  },
+  {
+   "id": 148,
+   "productId": 15,
+   "author": "Mehmet Kaya",
+   "rating": 4,
+   "comment": "Genel kalite tatmin edici, kargo ve paketleme sorunsuz ulaştı.",
+   "ageHours": 411
+  },
+  {
+   "id": 150,
+   "productId": 16,
+   "author": "Elif Şahin",
+   "rating": 4,
+   "comment": "Genel kalite tatmin edici, kargo ve paketleme sorunsuz ulaştı.",
+   "ageHours": 411
+  },
+  {
+   "id": 152,
+   "productId": 17,
+   "author": "Can Öztürk",
+   "rating": 4,
+   "comment": "Genel kalite tatmin edici, kargo ve paketleme sorunsuz ulaştı.",
+   "ageHours": 411
+  },
+  {
+   "id": 155,
+   "productId": 19,
+   "author": "Ceren Polat",
+   "rating": 4,
+   "comment": "Genel kalite tatmin edici, kargo ve paketleme sorunsuz ulaştı.",
+   "ageHours": 411
+  },
+  {
+   "id": 158,
+   "productId": 20,
+   "author": "Deniz Arslan",
+   "rating": 4,
+   "comment": "Genel kalite tatmin edici, kargo ve paketleme sorunsuz ulaştı.",
+   "ageHours": 411
+  },
+  {
+   "id": 160,
+   "productId": 21,
+   "author": "Kerem Aydın",
+   "rating": 4,
+   "comment": "Genel kalite tatmin edici, kargo ve paketleme sorunsuz ulaştı.",
+   "ageHours": 411
+  },
+  {
+   "id": 163,
+   "productId": 22,
+   "author": "Zeynep Demir",
+   "rating": 4,
+   "comment": "Genel kalite tatmin edici, kargo ve paketleme sorunsuz ulaştı.",
+   "ageHours": 411
+  },
+  {
+   "id": 165,
+   "productId": 23,
+   "author": "Elif Şahin",
+   "rating": 4,
+   "comment": "Bölümler akıcı, fakat daha fazla büyük ölçekli örnek senaryo eklenirse değeri artar.",
+   "ageHours": 411
+  },
+  {
+   "id": 167,
+   "productId": 24,
+   "author": "Can Öztürk",
+   "rating": 4,
+   "comment": "Temel çerçeve iyi; büyük sınıf bölme stratejileri daha detaylı verilebilir.",
+   "ageHours": 411
+  },
+  {
+   "id": 169,
+   "productId": 25,
+   "author": "Emre Yıldız",
+   "rating": 4,
+   "comment": "Kavramsal kısım güçlü; aggregate sınırları için daha fazla gerçek vaka iyi olur.",
+   "ageHours": 411
+  },
+  {
+   "id": 172,
+   "productId": 26,
+   "author": "Mert Kaya",
+   "rating": 4,
+   "comment": "İçerik dengeli; event-driven entegrasyon örnekleri biraz daha detaylanabilir.",
+   "ageHours": 411
+  },
+  {
+   "id": 175,
+   "productId": 27,
+   "author": "Kerem Aydın",
+   "rating": 4,
+   "comment": "Kısa özet iyi, UML benzeri görsel diyagramlar biraz daha fazla olsa süper olurdu.",
+   "ageHours": 411
+  },
+  {
+   "id": 177,
+   "productId": 28,
+   "author": "Nilay Özkan",
+   "rating": 4,
+   "comment": "Kimlik doğrulama net; yetki modeli kısımları için daha çok domain örneği faydalı olur.",
+   "ageHours": 411
+  },
+  {
+   "id": 180,
+   "productId": 30,
+   "author": "Ayşe Yılmaz",
+   "rating": 4,
+   "comment": "Genel kalite yüksek; backward compatibility stratejileri biraz daha uzun işlenebilir.",
+   "ageHours": 411
+  },
+  {
+   "id": 182,
+   "productId": 31,
+   "author": "Burak Aydın",
+   "rating": 4,
+   "comment": "Takım standardı anlatımı iyi; flaky test tespiti için daha fazla örnek beklenir.",
+   "ageHours": 411
+  },
+  {
+   "id": 184,
+   "productId": 32,
+   "author": "Baran Yalçın",
+   "rating": 4,
+   "comment": "Pratik yönü güçlü; gözlemleme metrikleri için daha fazla dashboard örneği beklenirdi.",
+   "ageHours": 411
+  },
+  {
+   "id": 188,
+   "productId": 34,
+   "author": "Mert Kaya",
+   "rating": 4,
+   "comment": "Genel kalite tatmin edici, kargo ve paketleme sorunsuz ulaştı.",
+   "ageHours": 411
+  },
+  {
+   "id": 191,
+   "productId": 36,
+   "author": "Kerem Aydın",
+   "rating": 4,
+   "comment": "Genel kalite tatmin edici, kargo ve paketleme sorunsuz ulaştı.",
+   "ageHours": 411
+  },
+  {
+   "id": 194,
+   "productId": 38,
+   "author": "Mehmet Kaya",
+   "rating": 4,
+   "comment": "Genel kalite tatmin edici, kargo ve paketleme sorunsuz ulaştı.",
+   "ageHours": 411
+  },
+  {
+   "id": 198,
+   "productId": 40,
+   "author": "Baran Yalçın",
+   "rating": 4,
+   "comment": "Genel kalite tatmin edici, kargo ve paketleme sorunsuz ulaştı.",
+   "ageHours": 411
+  },
+  {
+   "id": 200,
+   "productId": 41,
+   "author": "Ceren Polat",
+   "rating": 4,
+   "comment": "Genel kalite tatmin edici, kargo ve paketleme sorunsuz ulaştı.",
+   "ageHours": 411
+  },
+  {
+   "id": 202,
+   "productId": 42,
+   "author": "Mert Kaya",
+   "rating": 4,
+   "comment": "Genel kalite tatmin edici, kargo ve paketleme sorunsuz ulaştı.",
+   "ageHours": 411
+  },
+  {
+   "id": 204,
+   "productId": 43,
+   "author": "Derya Aksoy",
+   "rating": 4,
+   "comment": "Genel kalite tatmin edici, kargo ve paketleme sorunsuz ulaştı.",
+   "ageHours": 411
+  },
+  {
+   "id": 206,
+   "productId": 44,
+   "author": "Selin Demir",
+   "rating": 4,
+   "comment": "Genel kalite tatmin edici, kargo ve paketleme sorunsuz ulaştı.",
+   "ageHours": 411
+  },
+  {
+   "id": 210,
+   "productId": 46,
+   "author": "Ayşe Yılmaz",
+   "rating": 4,
+   "comment": "Genel kalite tatmin edici, kargo ve paketleme sorunsuz ulaştı.",
+   "ageHours": 411
+  },
+  {
+   "id": 212,
+   "productId": 47,
+   "author": "Burak Aydın",
+   "rating": 4,
+   "comment": "Genel kalite tatmin edici, kargo ve paketleme sorunsuz ulaştı.",
+   "ageHours": 411
+  },
+  {
+   "id": 215,
+   "productId": 49,
+   "author": "Emre Yıldız",
+   "rating": 4,
+   "comment": "Genel kalite tatmin edici, kargo ve paketleme sorunsuz ulaştı.",
+   "ageHours": 411
+  },
+  {
+   "id": 218,
+   "productId": 50,
+   "author": "Mert Kaya",
+   "rating": 4,
+   "comment": "Genel kalite tatmin edici, kargo ve paketleme sorunsuz ulaştı.",
+   "ageHours": 411
+  },
+  {
+   "id": 222,
+   "productId": 52,
+   "author": "Selin Demir",
+   "rating": 4,
+   "comment": "Genel kalite tatmin edici, kargo ve paketleme sorunsuz ulaştı.",
+   "ageHours": 411
+  },
+  {
+   "id": 228,
+   "productId": 56,
+   "author": "Burak Aydın",
+   "rating": 4,
+   "comment": "Genel kalite tatmin edici, kargo ve paketleme sorunsuz ulaştı.",
+   "ageHours": 411
+  },
+  {
+   "id": 230,
+   "productId": 57,
+   "author": "Baran Yalçın",
+   "rating": 4,
+   "comment": "Genel kalite tatmin edici, kargo ve paketleme sorunsuz ulaştı.",
+   "ageHours": 411
+  },
+  {
+   "id": 232,
+   "productId": 58,
+   "author": "Ceren Polat",
+   "rating": 4,
+   "comment": "Genel kalite tatmin edici, kargo ve paketleme sorunsuz ulaştı.",
+   "ageHours": 411
+  },
+  {
+   "id": 234,
+   "productId": 59,
+   "author": "Mert Kaya",
+   "rating": 4,
+   "comment": "Genel kalite tatmin edici, kargo ve paketleme sorunsuz ulaştı.",
+   "ageHours": 411
+  },
+  {
+   "id": 23,
+   "productId": 38,
+   "author": "Can Öztürk",
+   "rating": 5,
+   "comment": "Kırlent kılıfları kumaşı modern görünüyor, fermuarlar sorunsuz.",
+   "ageHours": 435
+  },
+  {
+   "id": 64,
+   "productId": 45,
+   "author": "Ceren Polat",
+   "rating": 5,
+   "comment": "Kumaş toparlayıcı, spor sırasında hareketi kısıtlamıyor.",
+   "ageHours": 435
+  },
+  {
+   "id": 72,
+   "productId": 3,
+   "author": "Mert Kaya",
+   "rating": 4,
+   "comment": "Şarj süresi iyi, günlük taşımada ağırlık dengeli.",
+   "ageHours": 435
+  },
+  {
+   "id": 120,
+   "productId": 2,
+   "author": "Elif Şahin",
+   "rating": 3,
+   "comment": "Ürün iş görüyor, açıklama kısmına birkaç ek detay daha faydalı olurdu.",
+   "ageHours": 435
+  },
+  {
+   "id": 125,
+   "productId": 5,
+   "author": "Ece Şahin",
+   "rating": 3,
+   "comment": "Ürün iş görüyor, açıklama kısmına birkaç ek detay daha faydalı olurdu.",
+   "ageHours": 435
+  },
+  {
+   "id": 128,
+   "productId": 6,
+   "author": "Derya Aksoy",
+   "rating": 3,
+   "comment": "Ürün iş görüyor, açıklama kısmına birkaç ek detay daha faydalı olurdu.",
+   "ageHours": 435
+  },
+  {
+   "id": 131,
+   "productId": 7,
+   "author": "Nilay Özkan",
+   "rating": 3,
+   "comment": "Ürün iş görüyor, açıklama kısmına birkaç ek detay daha faydalı olurdu.",
+   "ageHours": 435
+  },
+  {
+   "id": 140,
+   "productId": 12,
+   "author": "Ece Şahin",
+   "rating": 3,
+   "comment": "Boot tarafı iyi; güvenlik ve gözlemlenebilirlik entegrasyonu daha ayrıntılı anlatılabilir.",
+   "ageHours": 435
+  },
+  {
+   "id": 143,
+   "productId": 13,
+   "author": "Derya Aksoy",
+   "rating": 3,
+   "comment": "Ürün iş görüyor, açıklama kısmına birkaç ek detay daha faydalı olurdu.",
+   "ageHours": 435
+  },
+  {
+   "id": 146,
+   "productId": 14,
+   "author": "Nilay Özkan",
+   "rating": 3,
+   "comment": "Ürün iş görüyor, açıklama kısmına birkaç ek detay daha faydalı olurdu.",
+   "ageHours": 435
+  },
+  {
+   "id": 156,
+   "productId": 19,
+   "author": "Ece Şahin",
+   "rating": 3,
+   "comment": "Ürün iş görüyor, açıklama kısmına birkaç ek detay daha faydalı olurdu.",
+   "ageHours": 435
+  },
+  {
+   "id": 161,
+   "productId": 21,
+   "author": "Selin Demir",
+   "rating": 3,
+   "comment": "Ürün iş görüyor, açıklama kısmına birkaç ek detay daha faydalı olurdu.",
+   "ageHours": 435
+  },
+  {
+   "id": 170,
+   "productId": 25,
+   "author": "Ceren Polat",
+   "rating": 3,
+   "comment": "DDD temeli için iyi bir başlangıç; event storming örnekleri arttırılabilir.",
+   "ageHours": 435
+  },
+  {
+   "id": 173,
+   "productId": 26,
+   "author": "Deniz Arslan",
+   "rating": 3,
+   "comment": "İçerik faydalı; dağıtık transaction bölümlerinde daha fazla adım adım senaryo beklenirdi.",
+   "ageHours": 435
+  },
+  {
+   "id": 185,
+   "productId": 32,
+   "author": "Emre Yıldız",
+   "rating": 3,
+   "comment": "Çok pratik bir rehber; incident response akışına dair daha fazla örnek iyi olurdu.",
+   "ageHours": 435
+  },
+  {
+   "id": 196,
+   "productId": 39,
+   "author": "Burak Aydın",
+   "rating": 3,
+   "comment": "Ürün iş görüyor, açıklama kısmına birkaç ek detay daha faydalı olurdu.",
+   "ageHours": 435
+  },
+  {
+   "id": 207,
+   "productId": 44,
+   "author": "Nilay Özkan",
+   "rating": 3,
+   "comment": "Ürün iş görüyor, açıklama kısmına birkaç ek detay daha faydalı olurdu.",
+   "ageHours": 435
+  },
+  {
+   "id": 216,
+   "productId": 49,
+   "author": "Ceren Polat",
+   "rating": 3,
+   "comment": "Ürün iş görüyor, açıklama kısmına birkaç ek detay daha faydalı olurdu.",
+   "ageHours": 435
+  },
+  {
+   "id": 219,
+   "productId": 50,
+   "author": "Deniz Arslan",
+   "rating": 3,
+   "comment": "Ürün iş görüyor, açıklama kısmına birkaç ek detay daha faydalı olurdu.",
+   "ageHours": 435
+  },
+  {
+   "id": 223,
+   "productId": 52,
+   "author": "Nilay Özkan",
+   "rating": 3,
+   "comment": "Ürün iş görüyor, açıklama kısmına birkaç ek detay daha faydalı olurdu.",
+   "ageHours": 435
+  },
+  {
+   "id": 22,
+   "productId": 34,
+   "author": "Burak Aydın",
+   "rating": 5,
+   "comment": "İki katman dolap içinde iş çıkarıyor, kapaklar düzgün kapanıyor.",
+   "ageHours": 459
+  },
+  {
+   "id": 53,
+   "productId": 4,
+   "author": "Baran Yalçın",
+   "rating": 4,
+   "comment": "Kalıbı rahat, günlük kullanıma uygun bir tişört.",
+   "ageHours": 459
+  },
+  {
+   "id": 73,
+   "productId": 10,
+   "author": "Ece Şahin",
+   "rating": 5,
+   "comment": "Örnekler sade ve anlaşılır, ekip içinde referans olur.",
+   "ageHours": 459
+  },
+  {
+   "id": 21,
+   "productId": 30,
+   "author": "Elif Şahin",
+   "rating": 5,
+   "comment": "Versiyonlama ve hata gövdeleri bölümü API ekibimizle hemen paylaştık.",
+   "ageHours": 483
+  },
+  {
+   "id": 60,
+   "productId": 40,
+   "author": "Derya Aksoy",
+   "rating": 4,
+   "comment": "Kumaş yumuşak ve emicilik iyi, paketleme düzgün geldi.",
+   "ageHours": 483
+  },
+  {
+   "id": 77,
+   "productId": 34,
+   "author": "Kerem Aydın",
+   "rating": 4,
+   "comment": "Malzeme hissi iyi, evde düzeni toplamada işe yarıyor.",
+   "ageHours": 483
+  },
+  {
+   "id": 20,
+   "productId": 26,
+   "author": "Ayşe Yılmaz",
+   "rating": 5,
+   "comment": "Mikroservis hataları ve devre kesici anlatımı özellikle işe yarar.",
+   "ageHours": 507
+  },
+  {
+   "id": 59,
+   "productId": 35,
+   "author": "Kerem Aydın",
+   "rating": 5,
+   "comment": "Işık tonu çalışma masasında göz yormuyor, gövde dengeli.",
+   "ageHours": 507
+  },
+  {
+   "id": 19,
+   "productId": 22,
+   "author": "Mehmet Kaya",
+   "rating": 5,
+   "comment": "Dosya aktarım hızı beklentimin üstünde, kasa sağlam görünüyor.",
+   "ageHours": 531
+  },
+  {
+   "id": 54,
+   "productId": 9,
+   "author": "Ece Şahin",
+   "rating": 4,
+   "comment": "Masaüstü kablo ve kalem dağınıklığını toparladı, ölçüsü ideal.",
+   "ageHours": 531
+  },
+  {
+   "id": 18,
+   "productId": 18,
+   "author": "Zeynep Demir",
+   "rating": 4,
+   "comment": "Uygulama kurulumu kolay, zamanlayıcı işlevini sık kullanıyorum; sinyal zayıf odada ara ara kopuyor.",
+   "ageHours": 555
+  },
+  {
+   "id": 58,
+   "productId": 18,
+   "author": "Selin Demir",
+   "rating": 5,
+   "comment": "Kurulumu kolaydı, zamanlayıcı özelliği günlük rutinde çok işe yarıyor.",
+   "ageHours": 555
+  },
+  {
+   "id": 17,
+   "productId": 14,
+   "author": "Deniz Arslan",
+   "rating": 5,
+   "comment": "4K çekim netliği tatilde çok işime yaradı, montaj aksesuarları kutuda eksiksizdi.",
+   "ageHours": 579
+  },
+  {
+   "id": 63,
+   "productId": 16,
+   "author": "Deniz Arslan",
+   "rating": 4,
+   "comment": "Port çeşitliliği güzel, ısınır mı diye baktım ama normal seviyede kaldı.",
+   "ageHours": 579
+  },
+  {
+   "id": 16,
+   "productId": 6,
+   "author": "Can Öztürk",
+   "rating": 5,
+   "comment": "Hafif taban, günlük yürüyüşte konforlu; numara tarifine uygun geldi.",
+   "ageHours": 603
+  },
+  {
+   "id": 15,
+   "productId": 5,
+   "author": "Burak Aydın",
+   "rating": 4,
+   "comment": "Kot kalıbı slim ama bacakta fazla sıkmıyor; renk ilk yıkamada hafif açıldı.",
+   "ageHours": 627
+  },
+  {
+   "id": 14,
+   "productId": 4,
+   "author": "Elif Şahin",
+   "rating": 5,
+   "comment": "Pamuk dokusu günlük kullanımda çok rahat, yıkamadan sonra da formunu korudu.",
+   "ageHours": 651
+  },
+  {
+   "id": 13,
+   "productId": 49,
+   "author": "Burak Aydın",
+   "rating": 4,
+   "comment": "Triko yumuşak, kaşınma yapmadı; mevsim geçişi için tam istediğim kalınlıkta.",
+   "ageHours": 675
+  },
+  {
+   "id": 12,
+   "productId": 45,
+   "author": "Elif Şahin",
+   "rating": 5,
+   "comment": "Yüksek bel gerçekten toparlıyor, spor sırasında kaymıyor; kumaş nefes alıyor.",
+   "ageHours": 699
+  },
+  {
+   "id": 11,
+   "productId": 41,
+   "author": "Ayşe Yılmaz",
+   "rating": 5,
+   "comment": "Katlanınca dolaba giriyor, hafif ve taşıması kolay; çamaşır odası için pratik.",
+   "ageHours": 723
+  },
+  {
+   "id": 10,
+   "productId": 37,
+   "author": "Mehmet Kaya",
+   "rating": 4,
+   "comment": "Kapaklar sıkı kapanıyor, tezgah üstünde düzenli duruyor; cam parçalar dikkat ister.",
+   "ageHours": 747
+  },
+  {
+   "id": 9,
+   "productId": 33,
+   "author": "Zeynep Demir",
+   "rating": 5,
+   "comment": "Bambu yüzey düzgün, keserken kaymıyor; set fiyatına göre kaliteli.",
+   "ageHours": 771
+  },
+  {
+   "id": 8,
+   "productId": 29,
+   "author": "Kerem Aydın",
+   "rating": 5,
+   "comment": "Sorgu planı ve indeks ipuçları doğrudan projeme uyguladım, fark hemen hissedildi.",
+   "ageHours": 795
+  },
+  {
+   "id": 7,
+   "productId": 25,
+   "author": "Can Öztürk",
+   "rating": 4,
+   "comment": "DDD kavramlarını özetleyen bölümler iş hayatındaki örneklerle daha da güçlense süper olurdu; yine de faydalı.",
+   "ageHours": 819
+  },
+  {
+   "id": 6,
+   "productId": 21,
+   "author": "Burak Aydın",
+   "rating": 5,
+   "comment": "QHD çözünürlük metin ve tasarım işlerinde gözü yormuyor, renkler dengeli.",
+   "ageHours": 843
+  },
+  {
+   "id": 5,
+   "productId": 17,
+   "author": "Elif Şahin",
+   "rating": 5,
+   "comment": "Küçük gövdesine göre sesi temiz; masaüstünde film izlemek için ideal.",
+   "ageHours": 867
+  },
+  {
+   "id": 4,
+   "productId": 13,
+   "author": "Ayşe Yılmaz",
+   "rating": 5,
+   "comment": "Gürültü engelleme ofiste fark edilir şekilde işe yarıyor, uzun süre takınca da kulak yormuyor.",
+   "ageHours": 891
+  },
+  {
+   "id": 3,
+   "productId": 3,
+   "author": "Mehmet Kaya",
+   "rating": 5,
+   "comment": "Kapasite iddia edilenle uyumlu, hızlı şarj portu gerçekten zaman kazandırıyor.",
+   "ageHours": 915
+  },
+  {
+   "id": 2,
+   "productId": 2,
+   "author": "Zeynep Demir",
+   "rating": 4,
+   "comment": "Sağlık ve bildirim özellikleri iş görüyor; telefon eşleşmesi ara sıra yeniden istiyor.",
+   "ageHours": 939
+  },
+  {
+   "id": 1,
+   "productId": 1,
+   "author": "Mert Kaya",
+   "rating": 5,
+   "comment": "Kablosuz bağlantı stabil, müzik dinlerken gecikme hissetmedim. Batarya günlük kullanımda yeterli geldi.",
+   "ageHours": 963
+  },
+  {
+   "id": 40,
+   "productId": 10,
+   "author": "Ayşe Yılmaz",
+   "rating": 5,
+   "comment": "Yazılım prensiplerini sade dille özetliyor; kariyer başı için temel kaynak.",
+   "ageHours": 987
+  },
+  {
+   "id": 41,
+   "productId": 11,
+   "author": "Elif Şahin",
+   "rating": 5,
+   "comment": "Java sözdizimi ve koleksiyonlar bölümü ders notlarımda referans oldu.",
+   "ageHours": 1011
+  },
+  {
+   "id": 42,
+   "productId": 12,
+   "author": "Burak Aydın",
+   "rating": 5,
+   "comment": "Örnek proje adım adım ilerliyor, Spring Boot’a ilk giriş için çok uygun.",
+   "ageHours": 1035
+  },
+  {
+   "id": 43,
+   "productId": 16,
+   "author": "Can Öztürk",
+   "rating": 5,
+   "comment": "Mac ile monitör ve hub tek kabloda toplandı; ısınma kontrol altında.",
+   "ageHours": 1059
+  },
+  {
+   "id": 44,
+   "productId": 20,
+   "author": "Selin Demir",
+   "rating": 5,
+   "comment": "El ergonomisi iyi, uzun süre kod yazarken bile rahatsız etmedi.",
+   "ageHours": 1083
+  },
+  {
+   "id": 45,
+   "productId": 24,
+   "author": "Zeynep Demir",
+   "rating": 5,
+   "comment": "Kokular ve tekrarlanan yapılar bölümü kod okumayı kolaylaştırdı.",
+   "ageHours": 1107
+  },
+  {
+   "id": 46,
+   "productId": 28,
+   "author": "Mehmet Kaya",
+   "rating": 5,
+   "comment": "JWT ve form login örnekleri güncel Spring sürümüyle uyumlu anlatılmış.",
+   "ageHours": 1131
+  },
+  {
+   "id": 47,
+   "productId": 32,
+   "author": "Ayşe Yılmaz",
+   "rating": 4,
+   "comment": "CI/CD bölümü özet ama yön gösterici; derinlemesine için ek kaynak gerekir.",
+   "ageHours": 1155
+  },
+  {
+   "id": 48,
+   "productId": 36,
+   "author": "Elif Şahin",
+   "rating": 5,
+   "comment": "Kahvaltı sunumları için kaymaz yüzey gerçekten işe yarıyor, temizliği kolay.",
+   "ageHours": 1179
+  },
+  {
+   "id": 49,
+   "productId": 40,
+   "author": "Burak Aydın",
+   "rating": 5,
+   "comment": "Havlular emici ve yumuşak; banyo seti olarak komple yeterli.",
+   "ageHours": 1203
+  },
+  {
+   "id": 50,
+   "productId": 44,
+   "author": "Can Öztürk",
+   "rating": 4,
+   "comment": "Oversize kesim fotoğraftaki gibi; kumaş hafif, ütü istiyor.",
+   "ageHours": 1227
+  },
+  {
+   "id": 51,
+   "productId": 48,
+   "author": "Baran Yalçın",
+   "rating": 5,
+   "comment": "Ayar tokası sağlam, günlük kombinle sade duruyor.",
+   "ageHours": 1251
+  },
+  {
+   "id": 52,
+   "productId": 52,
+   "author": "Zeynep Demir",
+   "rating": 5,
+   "comment": "İnce cüzdana sığdı, kartlar çıkarken takılmıyor; deri kokusu hoş.",
+   "ageHours": 1275
+  }
+ ]
+}

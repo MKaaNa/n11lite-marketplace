@@ -6,6 +6,8 @@ import { getOrCreateSessionId, getRecommendations, trackProductView } from '../a
 import { createProductReview, getProductReviews } from '../api/reviewApi';
 import { useAuth } from '../context/AuthContext';
 import { useToast } from '../context/ToastContext';
+import { asset } from '../utils/asset';
+import { apiErrorMessage } from '../utils/errorMessage';
 
 const FALLBACK_IMAGE = 'https://placehold.co/600x600?text=N11Lite';
 
@@ -28,17 +30,6 @@ function formatBadge(badge) {
   return BADGE_LABELS[badge] || badge;
 }
 
-function getPriceModel(product) {
-  const isDiscounted = product.badge === 'DISCOUNTED';
-  if (!isDiscounted) {
-    return { isDiscounted: false, currentPrice: product.price, originalPrice: null, discountRate: null };
-  }
-
-  const discountRate = 20;
-  const originalPrice = Number((product.price / (1 - discountRate / 100)).toFixed(2));
-  return { isDiscounted: true, currentPrice: product.price, originalPrice, discountRate };
-}
-
 export default function ProductDetailPage() {
   const { slug } = useParams();
   const navigate = useNavigate();
@@ -50,6 +41,7 @@ export default function ProductDetailPage() {
   const [loading, setLoading] = useState(true);
   const [cartLoading, setCartLoading] = useState(false);
   const [error, setError] = useState('');
+  const [cartError, setCartError] = useState('');
 
   const [reviewSummary, setReviewSummary] = useState(null);
   const [reviewRating, setReviewRating] = useState(5);
@@ -76,6 +68,7 @@ export default function ProductDetailPage() {
         setProduct(productData);
         setSelectedImage(firstImage);
         setMainImageError(false);
+        setCartError('');
         setSelectedVariantId('');
         setQuantity(1);
 
@@ -125,7 +118,7 @@ export default function ProductDetailPage() {
     prefillCoupon = null,
     autoApplyCoupon = false,
   } = {}) {
-    setError('');
+    setCartError('');
 
     if (!user) {
       navigate('/login', {
@@ -138,7 +131,7 @@ export default function ProductDetailPage() {
 
     const hasVariants = Boolean(product?.variants?.length);
     if (hasVariants && !selectedVariantId) {
-      setError('Bu ürün için beden/numara seçmelisin.');
+      setCartError('Bu ürün için beden/numara seçmelisin.');
       return;
     }
 
@@ -159,11 +152,8 @@ export default function ProductDetailPage() {
         return;
       }
       showToast('Ürün sepete eklendi.', 'success');
-    } catch {
-      const isRedirect = goToCart || prefillCoupon;
-      setError(isRedirect
-        ? 'Sepete eklenemedi. Lütfen tekrar dene.'
-        : 'Ürün sepete eklenemedi.');
+    } catch (err) {
+      setCartError(apiErrorMessage(err, 'Ürün sepete eklenemedi. Lütfen tekrar dene.'));
     } finally {
       setCartLoading(false);
     }
@@ -202,8 +192,7 @@ export default function ProductDetailPage() {
       const reviewsRes = await getProductReviews(slug);
       setReviewSummary(reviewsRes.data);
     } catch (err) {
-      const msg = err?.response?.data?.message;
-      setReviewError(msg || 'Yorum gönderilemedi.');
+      setReviewError(apiErrorMessage(err, 'Yorum gönderilemedi.'));
     } finally {
       setReviewSubmitting(false);
     }
@@ -212,7 +201,6 @@ export default function ProductDetailPage() {
   const images = product?.images?.length ? product.images : [
     { id: 'fallback', imageUrl: FALLBACK_IMAGE, displayOrder: 1 },
   ];
-  const priceModel = product ? getPriceModel(product) : null;
   const hasVariants = Boolean(product?.variants?.length);
   const currentStock = hasVariants && selectedVariantId
     ? (product.variants.find((variant) => String(variant.id) === selectedVariantId)?.stock ?? product.stock)
@@ -289,13 +277,7 @@ export default function ProductDetailPage() {
               <p className="product-category">{product.category?.name}</p>
               <h1>{product.name}</h1>
               <div className="detail-price-box">
-                {priceModel?.isDiscounted && (
-                  <p className="detail-price-old">{formatPrice(priceModel.originalPrice)}</p>
-                )}
-                <p className="detail-price">{formatPrice(priceModel?.currentPrice || product.price)}</p>
-                {priceModel?.isDiscounted && (
-                  <p className="detail-discount-note">%{priceModel.discountRate} indirim fırsatı</p>
-                )}
+                <p className="detail-price">{formatPrice(product.price)}</p>
               </div>
               <p className="detail-description">{product.description}</p>
               {product.productCouponCode && (
@@ -328,6 +310,8 @@ export default function ProductDetailPage() {
               {showLowStockWarning && (
                 <div className="low-stock-badge">Son {currentStock} ürün!</div>
               )}
+
+              {cartError && <div className="alert alert--error" role="alert">{cartError}</div>}
 
               <div className="add-cart-panel">
                 {hasVariants && (
@@ -411,7 +395,7 @@ export default function ProductDetailPage() {
           </section>
           <div className="sticky-add-to-cart-mobile">
             <div>
-              <strong>{formatPrice(priceModel?.currentPrice || product.price)}</strong>
+              <strong>{formatPrice(product.price)}</strong>
               {showLowStockWarning && <span>Son {currentStock} ürün</span>}
             </div>
             <button
@@ -440,7 +424,7 @@ export default function ProductDetailPage() {
               <div className="reviews-empty-row">
                 <img
                   className="empty-state-visual empty-state-visual--compact"
-                  src="/assets/brand/illus-empty.png"
+                  src={asset('/assets/brand/illus-empty.png')}
                   alt=""
                   decoding="async"
                 />

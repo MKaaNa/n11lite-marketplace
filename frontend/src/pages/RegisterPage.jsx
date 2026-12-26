@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
+import { asset } from '../utils/asset';
 
 export default function RegisterPage() {
   const { registerUser } = useAuth();
@@ -52,7 +53,7 @@ export default function RegisterPage() {
         <h1>Kayıt Ol</h1>
         <img
           className="auth-illustration"
-          src="/assets/brand/illus-auth.png"
+          src={asset('/assets/brand/illus-auth.png')}
           alt=""
           decoding="async"
         />

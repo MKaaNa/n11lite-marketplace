@@ -1,0 +1,33 @@
+.demo-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 20px;
+  padding: 8px max(16px, calc((100% - 1180px) / 2));
+  background: var(--navy);
+  color: #fff;
+  font-size: 0.82rem;
+  line-height: 1.45;
+}
+.demo-banner p { margin: 0; flex: 1 1 380px; }
+.demo-banner a { color: #fff; text-decoration: underline; text-underline-offset: 2px; }
+.demo-banner-actions { display: flex; flex-wrap: wrap; gap: 6px; }
+.demo-banner button {
+  min-height: 32px;
+  padding: 4px 10px;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 999px;
+  background: transparent;
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.demo-banner button:hover { background: rgba(255, 255, 255, 0.14); }
+.demo-banner button[aria-pressed='true'] { background: #fff; color: var(--navy); }
+.demo-choices { display: grid; gap: 12px; margin-top: 20px; }
+.demo-choices button { width: 100%; min-height: 46px; }
+.demo-choices .secondary-button { font: inherit; font-weight: 700; cursor: pointer; }
+.demo-note { margin: 0 0 14px; color: var(--text-body); font-size: 0.92rem; line-height: 1.55; }
+.demo-payment-total { margin: 0 0 14px; font-size: 1.5rem; font-weight: 700; color: var(--text-primary); }

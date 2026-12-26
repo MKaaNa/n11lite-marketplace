@@ -1,4 +1,6 @@
 import axios from 'axios';
+import demoAdapter from '../demo/demoAdapter';
+import { IS_DEMO } from '../demo/demoMode';
 
 const TOKEN_KEY = 'n11lite_token';
 
@@ -12,6 +14,7 @@ const baseURL =
 
 const apiClient = axios.create({
   baseURL,
+  ...(IS_DEMO ? { adapter: demoAdapter } : {}),
 });
 
 apiClient.interceptors.request.use((config) => {

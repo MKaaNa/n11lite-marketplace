@@ -1,14 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { getAdminOrders, updateOrderStatus } from '../api/adminApi';
-
-const STATUS_LABELS = {
-  PAYMENT_PENDING: 'Ödeme Bekliyor',
-  PAID: 'Ödendi',
-  SHIPPED: 'Kargoda',
-  DELIVERED: 'Teslim Edildi',
-  FAILED: 'Başarısız',
-  CANCELLED: 'İptal Edildi',
-};
+import { apiErrorMessage } from '../utils/errorMessage';
+import { orderStatusLabel, paymentStatusLabel } from '../utils/orderLabels';
 
 function formatPrice(price) {
   return new Intl.NumberFormat('tr-TR', {
@@ -70,7 +63,7 @@ export default function AdminOrdersPage() {
       const response = await updateOrderStatus(orderId, status);
       setOrders((prev) => prev.map((o) => (o.id === orderId ? response.data : o)));
     } catch (err) {
-      setError(err.response?.data?.message || 'Durum güncellenemedi.');
+      setError(apiErrorMessage(err, 'Durum güncellenemedi.'));
     } finally {
       setUpdating(null);
     }
@@ -145,7 +138,7 @@ export default function AdminOrdersPage() {
                   <td>{order.userEmail}</td>
                   <td>
                     <span className={`order-status-badge order-status-badge--${order.status.toLowerCase()}`}>
-                      {STATUS_LABELS[order.status] || order.status}
+                      {orderStatusLabel(order.status)}
                     </span>
                   </td>
                   <td>
@@ -154,7 +147,7 @@ export default function AdminOrdersPage() {
                       : order.paymentStatus === 'FAILED' ? 'failed'
                       : 'pending'
                     }`}>
-                      {order.paymentStatus}
+                      {paymentStatusLabel(order.paymentStatus)}
                     </span>
                   </td>
                   <td>{formatPrice(order.totalAmount)}</td>

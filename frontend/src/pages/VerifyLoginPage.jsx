@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { resendLoginVerification } from '../api/authApi';
 import { useAuth } from '../context/AuthContext';
+import { asset } from '../utils/asset';
 
 const CODE_TTL_MS = 2 * 60 * 1000;
 
@@ -98,7 +99,7 @@ export default function VerifyLoginPage() {
         <h1>Girişi Doğrula</h1>
         <img
           className="auth-illustration"
-          src="/assets/brand/illus-auth.png"
+          src={asset('/assets/brand/illus-auth.png')}
           alt=""
           decoding="async"
         />

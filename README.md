@@ -164,12 +164,13 @@ Local demo admin panel:
 http://localhost:5173/admin/orders
 ```
 
-Local demo admin credentials only:
+No admin password is published here. To try the panel locally, register a user and give it the admin role:
 
-```text
-email: admin@n11lite.com
-password: N11LiteAdmin2026!
+```powershell
+docker compose exec postgres psql -U n11_dev_user -d n11_marketplace -c "UPDATE users SET role = 'ADMIN' WHERE email = 'you@example.com'"
 ```
+
+Then log out and log in again. The [browser demo](#browser-demo) opens the same panel with one click and needs no account.
 
 ## Demo Customer Users
 
@@ -264,6 +265,19 @@ Frontend runs on:
 ```text
 http://localhost:5173
 ```
+
+## Browser Demo
+
+The frontend can also be built as a static demo that needs no backend, database or payment keys:
+
+```bash
+cd frontend
+npm install
+npm run build:demo
+npm run preview:demo
+```
+
+In this mode `src/demo/demoServer.js` answers the API calls in the browser, following the rules of the backend services. The catalog is exported from the Flyway migrations and the state is kept in `localStorage`. Sign-in is one click (customer or admin), the payment step is a simulation, and card details are never requested. The normal build does not include any demo code.
 
 ## Iyzico Payment Notes
 
@@ -388,7 +402,7 @@ http://localhost:5173
 15. Create order from the cart page by entering a shipping address.
 16. Start the Iyzico payment flow from the cart page.
 17. If sandbox credentials are missing, confirm the friendly configuration message.
-18. Login as the demo admin user and update order status from the admin panel.
+18. Login as a user with the admin role and update order status from the admin panel.
 19. Use Swagger for API documentation and manual endpoint testing.
 
 ## Testing and Build

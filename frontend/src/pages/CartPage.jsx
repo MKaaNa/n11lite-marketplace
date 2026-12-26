@@ -7,6 +7,10 @@ import { createOrder } from '../api/orderApi';
 import { getPaymentStatus, initiatePayment } from '../api/paymentApi';
 import { listPaymentCards } from '../api/paymentCardsApi';
 import { useToast } from '../context/ToastContext';
+import { IS_DEMO } from '../demo/demoMode';
+import { asset } from '../utils/asset';
+import { apiErrorMessage } from '../utils/errorMessage';
+import { orderStatusLabel, paymentStatusLabel } from '../utils/orderLabels';
 
 const FALLBACK_IMAGE = 'https://placehold.co/300x300?text=N11Lite';
 
@@ -97,7 +101,7 @@ export default function CartPage() {
       } catch (err) {
         if (!cancelled) {
           setAppliedCoupon(null);
-          setError(err.response?.data?.message || 'Kupon uygulanamadı.');
+          setError(apiErrorMessage(err, 'Kupon uygulanamadı.'));
           showToast('Kupon otomatik uygulanamadı; Kuponu Uygula ile tekrar dene.', 'info');
         }
       } finally {
@@ -182,8 +186,8 @@ export default function CartPage() {
       setCart(response.data);
       clearCouponAfterCartChange();
       clearCheckoutAfterCartChange();
-    } catch {
-      setError('Adet güncellenemedi.');
+    } catch (err) {
+      setError(apiErrorMessage(err, 'Adet güncellenemedi.'));
     } finally {
       setUpdating(false);
     }
@@ -256,7 +260,7 @@ export default function CartPage() {
       showToast('Kupon uygulandı.', 'success');
     } catch (err) {
       setAppliedCoupon(null);
-      setError(err.response?.data?.message || 'Kupon uygulanamadı.');
+      setError(apiErrorMessage(err, 'Kupon uygulanamadı.'));
     } finally {
       setUpdating(false);
     }
@@ -299,10 +303,12 @@ export default function CartPage() {
         couponCode: appliedCoupon?.code || null,
       });
       setCreatedOrder(response.data);
-      setMessage('Sipariş oluşturuldu. Iyzico ödeme sayfasına yönlendiriliyorsun.');
+      setMessage(IS_DEMO
+        ? 'Sipariş oluşturuldu. Ödeme simülasyonuna yönlendiriliyorsun.'
+        : 'Sipariş oluşturuldu. Iyzico ödeme sayfasına yönlendiriliyorsun.');
       await startPaymentForOrder(response.data.id, true);
     } catch (err) {
-      setError(err.response?.data?.message || 'Sipariş oluşturulamadı.');
+      setError(apiErrorMessage(err, 'Sipariş oluşturulamadı.'));
     } finally {
       setCreatingOrder(false);
     }
@@ -347,7 +353,7 @@ export default function CartPage() {
           body: 'Ödeme backend akışı hazır. Sandbox API bilgileri ve erişilebilir callback URL tanımlandığında kullanıcı Iyzico ödeme sayfasına yönlendirilir.',
         });
       } else {
-        setPaymentError(backendMessage || 'Ödeme başlatılamadı.');
+        setPaymentError(apiErrorMessage(err, 'Ödeme başlatılamadı.'));
       }
     } finally {
       setStartingPayment(false);
@@ -434,7 +440,7 @@ export default function CartPage() {
         <div className="alert alert--info empty-cart-state">
           <img
             className="empty-state-visual"
-            src="/assets/brand/illus-empty.png"
+            src={asset('/assets/brand/illus-empty.png')}
             alt=""
             decoding="async"
           />
@@ -529,8 +535,9 @@ export default function CartPage() {
             )}
 
             <p className="checkout-note">
-              Bu ekrandan sipariş oluşturabilir ve Iyzico ödeme akışını başlatabilirsin.
-              Sandbox bilgileri tanımlı değilse ödeme sayfası yerine bilgilendirme gösterilir.
+              {IS_DEMO
+                ? 'Ödeme adımı simülasyondur: kart bilgisi istenmez, para çekilmez.'
+                : 'Bu ekrandan sipariş oluşturabilir ve Iyzico ödeme akışını başlatabilirsin. Sandbox bilgileri tanımlı değilse ödeme sayfası yerine bilgilendirme gösterilir.'}
             </p>
             {installmentEligible && (
               <p className="checkout-note subtle">
@@ -616,28 +623,30 @@ export default function CartPage() {
                 />
               </label>
 
-              <div className="saved-cards-panel">
-                <h3>Kayıtlı kartlar (Iyzico)</h3>
-                <p className="checkout-note subtle">
-                  Sandbox test kartı bilgileri Iyzico dokümantasyonundan alınmalıdır; güvenlik nedeniyle tam kart numarası
-                  uygulamada saklanmaz veya önceden doldurulmaz. Kayıtlı kartlar yalnızca maskeli bilgi ve son dört hane ile
-                  gösterilir.
-                </p>
-                {savedCards.length > 0 && (
-                  <ul className="saved-card-list">
-                    {savedCards.map((c) => (
-                      <li key={c.cardToken}>
-                        <span>
-                          {c.cardAlias || 'Kart'} · **** {c.lastFourDigits || '????'} ({c.cardAssociation || '—'})
-                        </span>
-                      </li>
-                    ))}
-                  </ul>
-                )}
-                <Link className="details-link" to="/account/cards">
-                  Kartlarımı Yönet
-                </Link>
-              </div>
+              {!IS_DEMO && (
+                <div className="saved-cards-panel">
+                  <h3>Kayıtlı kartlar (Iyzico)</h3>
+                  <p className="checkout-note subtle">
+                    Sandbox test kartı bilgileri Iyzico dokümantasyonundan alınmalıdır; güvenlik nedeniyle tam kart numarası
+                    uygulamada saklanmaz veya önceden doldurulmaz. Kayıtlı kartlar yalnızca maskeli bilgi ve son dört hane ile
+                    gösterilir.
+                  </p>
+                  {savedCards.length > 0 && (
+                    <ul className="saved-card-list">
+                      {savedCards.map((c) => (
+                        <li key={c.cardToken}>
+                          <span>
+                            {c.cardAlias || 'Kart'} · **** {c.lastFourDigits || '????'} ({c.cardAssociation || '—'})
+                          </span>
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                  <Link className="details-link" to="/account/cards">
+                    Kartlarımı Yönet
+                  </Link>
+                </div>
+              )}
 
               <button
                 type="button"
@@ -653,8 +662,8 @@ export default function CartPage() {
               <div className="order-result">
                 <h3>Sipariş Oluşturuldu</h3>
                 <p>Sipariş No: #{createdOrder.id}</p>
-                <p>Sipariş Durumu: {createdOrder.status}</p>
-                <p>Ödeme Durumu: {createdOrder.paymentStatus}</p>
+                <p>Sipariş Durumu: {orderStatusLabel(createdOrder.status)}</p>
+                <p>Ödeme Durumu: {paymentStatusLabel(createdOrder.paymentStatus)}</p>
                 {createdOrder.discountAmount > 0 && (
                   <p>İndirim: -{formatPrice(createdOrder.discountAmount)}</p>
                 )}
@@ -662,7 +671,7 @@ export default function CartPage() {
 
                 <p className="payment-status-note">
                   {startingPayment
-                    ? 'Iyzico ödeme sayfası hazırlanıyor...'
+                    ? `${IS_DEMO ? 'Ödeme' : 'Iyzico ödeme'} sayfası hazırlanıyor...`
                     : 'Sipariş oluşturulduğunda ödeme sayfası otomatik açılır.'}
                 </p>
               </div>
@@ -686,7 +695,7 @@ export default function CartPage() {
                   target="_blank"
                   rel="noreferrer"
                 >
-                  Iyzico Ödeme Sayfasına Git
+                  {IS_DEMO ? 'Ödeme Simülasyonuna Git' : 'Iyzico Ödeme Sayfasına Git'}
                 </a>
                 <p className="payment-status-note">
                   Ödeme tamamlandıktan sonra ödeme durumunu buradan kontrol edebilirsin.
@@ -717,7 +726,7 @@ export default function CartPage() {
 
                 {paymentStatusInfo && (
                   <p>
-                    <strong>{paymentStatusInfo.status}</strong> - {paymentStatusInfo.message}
+                    {paymentStatusInfo.message}
                   </p>
                 )}
               </div>

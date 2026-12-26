@@ -1,15 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { getMyOrders } from '../api/orderApi';
-
-const STATUS_LABELS = {
-  PAYMENT_PENDING: 'Ödeme Bekliyor',
-  PAID: 'Ödendi',
-  SHIPPED: 'Kargoda',
-  DELIVERED: 'Teslim Edildi',
-  FAILED: 'Başarısız',
-  CANCELLED: 'İptal Edildi',
-};
+import { orderStatusLabel, paymentStatusLabel } from '../utils/orderLabels';
 
 function formatPrice(price) {
   return new Intl.NumberFormat('tr-TR', {
@@ -86,12 +78,12 @@ export default function AccountOrdersPage() {
                   <p>{formatDate(order.createdAt)}</p>
                 </div>
                 <span className={`order-status-badge order-status-badge--${order.status.toLowerCase()}`}>
-                  {STATUS_LABELS[order.status] || order.status}
+                  {orderStatusLabel(order.status)}
                 </span>
               </div>
 
               <div className="account-order-meta">
-                <span>Ödeme: {order.paymentStatus || '-'}</span>
+                <span>Ödeme: {paymentStatusLabel(order.paymentStatus)}</span>
                 <span>Toplam: {formatPrice(order.totalAmount)}</span>
                 <span>Kupon: {order.couponCode || '-'}</span>
               </div>

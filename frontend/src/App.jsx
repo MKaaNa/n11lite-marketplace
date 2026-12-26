@@ -1,5 +1,6 @@
 import { Route, Routes } from 'react-router-dom';
 import AppHeader from './components/AppHeader.jsx';
+import ScrollToTop from './components/ScrollToTop.jsx';
 import ProtectedRoute from './components/ProtectedRoute.jsx';
 import AdminRoute from './components/AdminRoute.jsx';
 import ProductDetailPage from './pages/ProductDetailPage.jsx';
@@ -14,19 +15,36 @@ import AccountAddressesPage from './pages/AccountAddressesPage.jsx';
 import AccountCardsPage from './pages/AccountCardsPage.jsx';
 import AccountOrdersPage from './pages/AccountOrdersPage.jsx';
 import { ToastProvider } from './context/ToastContext.jsx';
+import DemoBanner from './demo/DemoBanner.jsx';
+import DemoCardsPage from './demo/DemoCardsPage.jsx';
+import DemoLoginPage from './demo/DemoLoginPage.jsx';
+import DemoPaymentPage from './demo/DemoPaymentPage.jsx';
+import { IS_DEMO } from './demo/demoMode';
 
 export default function App() {
   return (
     <ToastProvider>
+      <ScrollToTop />
+      {IS_DEMO && <DemoBanner />}
       <AppHeader />
       <Routes>
         <Route path="/" element={<ProductListPage />} />
         <Route path="/products" element={<ProductListPage />} />
         <Route path="/stores/:storeId" element={<StoreReviewsPage />} />
         <Route path="/products/:slug" element={<ProductDetailPage />} />
-        <Route path="/register" element={<RegisterPage />} />
-        <Route path="/login" element={<LoginPage />} />
-        <Route path="/verify-login" element={<VerifyLoginPage />} />
+        <Route path="/register" element={IS_DEMO ? <DemoLoginPage /> : <RegisterPage />} />
+        <Route path="/login" element={IS_DEMO ? <DemoLoginPage /> : <LoginPage />} />
+        <Route path="/verify-login" element={IS_DEMO ? <DemoLoginPage /> : <VerifyLoginPage />} />
+        {IS_DEMO && (
+          <Route
+            path="/demo/payment/:orderId"
+            element={(
+              <ProtectedRoute>
+                <DemoPaymentPage />
+              </ProtectedRoute>
+            )}
+          />
+        )}
         <Route
           path="/cart"
           element={(
@@ -55,7 +73,7 @@ export default function App() {
           path="/account/cards"
           element={(
             <ProtectedRoute>
-              <AccountCardsPage />
+              {IS_DEMO ? <DemoCardsPage /> : <AccountCardsPage />}
             </ProtectedRoute>
           )}
         />

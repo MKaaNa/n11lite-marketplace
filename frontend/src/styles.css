@@ -792,12 +792,6 @@ h1, h2, h3 {
 
 .product-price-box { margin-bottom: 8px; }
 
-.product-price-row {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-
 .product-price {
   margin: 0;
   font-family: var(--font-display);
@@ -805,23 +799,6 @@ h1, h2, h3 {
   font-weight: 400;
   color: var(--amber);
   letter-spacing: -0.01em;
-}
-
-.product-price-old {
-  margin: 2px 0 0;
-  font-size: 0.76rem;
-  color: var(--text-muted);
-  text-decoration: line-through;
-}
-
-.product-discount-note {
-  margin: 0;
-  padding: 2px 7px;
-  border-radius: var(--radius-full);
-  background: rgba(212,146,26,0.1);
-  color: var(--amber);
-  font-size: 0.63rem;
-  font-weight: 700;
 }
 
 .product-stock {
@@ -1104,26 +1081,6 @@ h1, h2, h3 {
 }
 
 .detail-price-box { margin: 0 0 16px; }
-
-.detail-price-old {
-  margin: 0;
-  font-size: 1rem;
-  color: var(--text-muted);
-  text-decoration: line-through;
-}
-
-.detail-discount-note {
-  display: inline-flex;
-  align-items: center;
-  margin: 6px 0 4px;
-  padding: 3px 10px;
-  border-radius: var(--radius-full);
-  border: 1px solid var(--success-border);
-  background: var(--success-bg);
-  color: var(--success);
-  font-size: 0.8rem;
-  font-weight: 700;
-}
 
 .detail-description {
   margin: 0 0 18px;
@@ -3186,11 +3143,29 @@ button:disabled { cursor: not-allowed; opacity: 0.45; }
     flex-direction: column;
   }
 
-  .main-nav,
-  .user-menu {
-    align-items: flex-start;
-    flex-direction: column;
+  /* Compact header: logo and account on the first row, links on the second. */
+  .app-header {
+    gap: 4px;
+    padding: 10px 16px 6px;
   }
+  .main-nav {
+    flex-wrap: wrap;
+    margin: 0 -6px;
+  }
+  .main-nav a {
+    padding: 8px 6px;
+    font-size: 0.8rem;
+  }
+  .main-nav a.active::after {
+    left: 6px;
+    right: 6px;
+  }
+  .user-menu {
+    position: absolute;
+    top: 12px;
+    right: 16px;
+  }
+  .user-menu span { max-width: 110px; }
 
   .search-bar input { width: 100%; }
 
@@ -3235,9 +3210,6 @@ button:disabled { cursor: not-allowed; opacity: 0.45; }
   .hero-highlights { grid-template-columns: 1fr; }
 
   .add-cart-panel { padding: 12px; }
-  .checkout-stepper {
-    grid-template-columns: 1fr;
-  }
   .sticky-add-to-cart-mobile {
     position: fixed;
     left: 10px;

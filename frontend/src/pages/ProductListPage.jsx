@@ -1,8 +1,10 @@
 import { useCallback, useEffect, useState } from 'react';
+import { useSearchParams } from 'react-router-dom';
 import { getCategories, getProducts } from '../api/catalogApi';
 import CategoryFilter from '../components/CategoryFilter';
 import ProductCard from '../components/ProductCard';
 import SearchBar from '../components/SearchBar';
+import { asset } from '../utils/asset';
 
 const PAGE_SIZE = 15;
 const SKELETON_COUNT = 15;
@@ -23,10 +25,12 @@ function getVisiblePageIndices(currentPage, totalPages, maxButtons = 5) {
 export default function ProductListPage() {
   const [categories, setCategories] = useState([]);
   const [productsPage, setProductsPage] = useState(null);
-  const [selectedCategory, setSelectedCategory] = useState('');
-  const [search, setSearch] = useState('');
-  const [sort, setSort] = useState('recommended');
-  const [page, setPage] = useState(0);
+  // Filters live in the URL, so they survive reload, back/forward and shared links.
+  const [searchParams, setSearchParams] = useSearchParams();
+  const selectedCategory = searchParams.get('category') || '';
+  const search = searchParams.get('search') || '';
+  const sort = searchParams.get('sort') || 'recommended';
+  const page = Math.max(0, (Number.parseInt(searchParams.get('page'), 10) || 1) - 1);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState('');
 
@@ -67,24 +71,32 @@ export default function ProductListPage() {
     loadProducts();
   }, [selectedCategory, search, page, sort]);
 
-  const handleCategoryChange = useCallback((categorySlug) => {
-    setSelectedCategory(categorySlug);
-    setPage(0);
-  }, []);
+  const updateFilters = useCallback((changes, options) => {
+    setSearchParams((current) => {
+      const next = new URLSearchParams(current);
+      next.delete('page');
+      Object.entries(changes).forEach(([key, value]) => {
+        if (value) {
+          next.set(key, value);
+        } else {
+          next.delete(key);
+        }
+      });
+      return next;
+    }, options);
+  }, [setSearchParams]);
 
   const handleSearch = useCallback((value) => {
-    setSearch(value);
-    setPage(0);
-  }, []);
+    if (value !== search) {
+      updateFilters({ search: value }, { replace: true });
+    }
+  }, [search, updateFilters]);
+
+  const goToPage = (pageIndex) => updateFilters({ page: pageIndex > 0 ? String(pageIndex + 1) : '' });
 
   const products = productsPage?.content || [];
   const totalPages = productsPage?.totalPages || 0;
   const pageNumbers = getVisiblePageIndices(page, totalPages, 5);
-
-  const handleSortChange = useCallback((event) => {
-    setSort(event.target.value);
-    setPage(0);
-  }, []);
 
   return (
     <main>
@@ -125,12 +137,14 @@ export default function ProductListPage() {
           <CategoryFilter
             categories={categories}
             selectedCategory={selectedCategory}
-            onSelectCategory={handleCategoryChange}
+            onSelectCategory={(category) => updateFilters({ category })}
           />
           <select
             className="sort-select"
             value={sort}
-            onChange={handleSortChange}
+            onChange={(event) => updateFilters({
+              sort: event.target.value === 'recommended' ? '' : event.target.value,
+            })}
             aria-label="Sıralama"
           >
             <option value="recommended">Önerilen</option>
@@ -169,7 +183,7 @@ export default function ProductListPage() {
         <div className="alert alert--info catalog-empty-state">
           <img
             className="empty-state-visual"
-            src="/assets/brand/illus-empty.png"
+            src={asset('/assets/brand/illus-empty.png')}
             alt=""
             decoding="async"
           />
@@ -189,7 +203,7 @@ export default function ProductListPage() {
             <button
               type="button"
               disabled={page === 0}
-              onClick={() => setPage((currentPage) => currentPage - 1)}
+              onClick={() => goToPage(page - 1)}
             >
               Önceki
             </button>
@@ -198,7 +212,7 @@ export default function ProductListPage() {
                 type="button"
                 key={pageIndex}
                 className={page === pageIndex ? 'page-number active' : 'page-number'}
-                onClick={() => setPage(pageIndex)}
+                onClick={() => goToPage(pageIndex)}
               >
                 {pageIndex + 1}
               </button>
@@ -206,7 +220,7 @@ export default function ProductListPage() {
             <button
               type="button"
               disabled={productsPage.last || products.length < PAGE_SIZE}
-              onClick={() => setPage((currentPage) => currentPage + 1)}
+              onClick={() => goToPage(page + 1)}
             >
               Sonraki
             </button>

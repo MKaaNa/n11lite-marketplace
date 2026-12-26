@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
+import { asset } from '../utils/asset';
 
 export default function LoginPage() {
   const { startLogin } = useAuth();
@@ -50,7 +51,7 @@ export default function LoginPage() {
         <h1>Giriş Yap</h1>
         <img
           className="auth-illustration"
-          src="/assets/brand/illus-auth.png"
+          src={asset('/assets/brand/illus-auth.png')}
           alt=""
           decoding="async"
         />

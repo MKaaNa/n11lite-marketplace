@@ -8,6 +8,7 @@ import {
   updateAddress,
 } from '../api/addressApi';
 import { useToast } from '../context/ToastContext';
+import { apiErrorMessage } from '../utils/errorMessage';
 
 export default function AccountAddressesPage() {
   const { showToast } = useToast();
@@ -57,7 +58,7 @@ export default function AccountAddressesPage() {
       showToast('Adres kaydedildi.', 'success');
       await loadAddresses();
     } catch (err) {
-      setError(err.response?.data?.message || 'Adres kaydedilemedi.');
+      setError(apiErrorMessage(err, 'Adres kaydedilemedi.'));
     } finally {
       setSaving(false);
     }
@@ -70,7 +71,7 @@ export default function AccountAddressesPage() {
       showToast('Varsayılan adres güncellendi.', 'success');
       await loadAddresses();
     } catch (err) {
-      setError(err.response?.data?.message || 'Varsayılan adres güncellenemedi.');
+      setError(apiErrorMessage(err, 'Varsayılan adres güncellenemedi.'));
     }
   }
 
@@ -84,7 +85,7 @@ export default function AccountAddressesPage() {
       showToast('Adres silindi.', 'info');
       await loadAddresses();
     } catch (err) {
-      setError(err.response?.data?.message || 'Adres silinemedi.');
+      setError(apiErrorMessage(err, 'Adres silinemedi.'));
     }
   }
 
@@ -124,7 +125,7 @@ export default function AccountAddressesPage() {
       handleCancelEdit();
       await loadAddresses();
     } catch (err) {
-      setError(err.response?.data?.message || 'Adres güncellenemedi.');
+      setError(apiErrorMessage(err, 'Adres güncellenemedi.'));
     } finally {
       setSaving(false);
     }

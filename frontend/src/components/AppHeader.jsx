@@ -2,6 +2,8 @@ import { useEffect, useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 import { getCart } from '../api/cartApi';
+import { IS_DEMO } from '../demo/demoMode';
+import { asset } from '../utils/asset';
 
 export default function AppHeader() {
   const { user, loading, logout } = useAuth();
@@ -34,7 +36,7 @@ export default function AppHeader() {
       <Link className="brand-link brand-link--logo" to="/products" title="N11Lite — Ürünler">
         <img
           className="brand-logo-img"
-          src="/assets/brand/logo-wide.png"
+          src={asset('/assets/brand/logo-wide.png')}
           alt="N11Lite"
           width={150}
           height={40}
@@ -52,7 +54,7 @@ export default function AppHeader() {
         {!loading && !user && (
           <>
             <NavLink to="/login">Giriş Yap</NavLink>
-            <NavLink to="/register">Kayıt Ol</NavLink>
+            {!IS_DEMO && <NavLink to="/register">Kayıt Ol</NavLink>}
           </>
         )}
 

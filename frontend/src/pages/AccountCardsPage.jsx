@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { deletePaymentCard, listPaymentCards, registerPaymentCard } from '../api/paymentCardsApi';
 import { useToast } from '../context/ToastContext';
+import { apiErrorMessage } from '../utils/errorMessage';
 
 export default function AccountCardsPage() {
   const { showToast } = useToast();
@@ -62,7 +63,7 @@ export default function AccountCardsPage() {
       showToast(editingCardToken ? 'Kart güncellendi.' : 'Kart kaydedildi.', 'success');
       await loadCards();
     } catch (err) {
-      setError(err.response?.data?.message || (editingCardToken ? 'Kart güncellenemedi.' : 'Kart kaydedilemedi.'));
+      setError(apiErrorMessage(err, editingCardToken ? 'Kart güncellenemedi.' : 'Kart kaydedilemedi.'));
     } finally {
       setSaving(false);
     }
@@ -78,7 +79,7 @@ export default function AccountCardsPage() {
       showToast('Kart silindi.', 'info');
       await loadCards();
     } catch (err) {
-      setError(err.response?.data?.message || 'Kart silinemedi.');
+      setError(apiErrorMessage(err, 'Kart silinemedi.'));
     }
   }
 
