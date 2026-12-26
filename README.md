@@ -268,6 +268,8 @@ http://localhost:5173
 
 ## Browser Demo
 
+Live: https://mkaana.github.io/n11lite-marketplace/
+
 The frontend can also be built as a static demo that needs no backend, database or payment keys:
 
 ```bash

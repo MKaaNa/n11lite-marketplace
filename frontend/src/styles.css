@@ -1788,7 +1788,7 @@ h1, h2, h3 {
   letter-spacing: 0.04em;
 }
 
-.radio-line {
+.checkout-panel .radio-line {
   display: flex;
   align-items: center;
   gap: 7px;
